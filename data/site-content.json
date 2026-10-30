@@ -1,0 +1,2778 @@
+{
+  "contact": {
+    "phone": "093700037",
+    "email": "info@armeniaelite.am",
+    "whatsapp": "37493700037",
+    "telegram": "armeniaelite"
+  },
+  "rates": {
+    "USD": 1,
+    "EUR": 0.8933,
+    "AMD": 361.43,
+    "CNY": 6.69,
+    "RUB": 83.95
+  },
+  "dictionaries": {
+    "hy": {
+      "brand": "Armenia Elite Tours & Concierge",
+      "brandShort": "Armenia Elite",
+      "brandTag": "Տուրեր և կոնսյերժ",
+      "language": "Լեզու",
+      "currency": "Արժույթ",
+      "whatsappFloat": {
+        "label": "WhatsApp",
+        "message": "Բարև ձեզ, հետաքրքրված եմ ձեր VIP կոնսյերժով և տուրիստական ծառայություններով Հայաստանում։"
+      },
+      "dateHint": "ՕՕ.ԱԱ.ՏՏՏՏ",
+      "search": {
+        "label": "Որոնում",
+        "placeholder": "Տուրեր, վայրեր, հյուրանոցներ",
+        "empty": "Համընկնում չկա։ Փորձեք վայր, հյուրանոց կամ տուր։",
+        "tours": "Տուրեր",
+        "destinations": "Վայրեր",
+        "hotels": "Հյուրանոցներ",
+        "close": "Փակել որոնումը",
+        "recent": "Վերջին որոնումները",
+        "clearHistory": "Մաքրել պատմությունը"
+      },
+      "nav": {
+        "tours": "Տուրեր",
+        "vip": "VIP փաթեթներ",
+        "transfer": "Օդանավակայան",
+        "hotels": "Հյուրանոցներ",
+        "about": "Հայաստան",
+        "contact": "Կապ",
+        "cta": "Պլանավորել ուղևորությունը",
+        "menu": "Մենյու",
+        "closeMenu": "Փակել մենյուն"
+      },
+      "hero": {
+        "kicker": "Ամբողջական VIP կոնսյերժ",
+        "title": "Բացահայտեք Հայաստանը առաջին կարգի հարմարավետությամբ",
+        "subtitle": "Օդանավակայանի տրանսֆեր • Ընտիր հյուրանոցներ • Անհատական տուրեր",
+        "body": "Դիմավորում ենք դարպասի մոտ, տեղափոխում շքեղությամբ և կազմում ամեն ժամը. դուք գնում եք միայն ավիատոմսը։"
+      },
+      "booking": {
+        "dates": "Ուղևորության ամսաթվեր",
+        "guests": "Հյուրեր",
+        "type": "Տուրի տեսակ",
+        "pickup": "Օդանավակայանի դիմավորում",
+        "pickupYes": "Այո — հանդիպում EVN-ում",
+        "pickupNo": "Պետք չէ",
+        "search": "Ստուգել հասանելիությունը",
+        "private": "Անհատական",
+        "group": "Փոքր խումբ",
+        "vip": "VIP կոնսյերժ"
+      },
+      "services": {
+        "kicker": "Ինչու մենք",
+        "title": "Մեկ գործակալություն։ Ամեն մանրուքը մեր վրա է։",
+        "subtitle": "Ինքնաթիռի կամրջից մինչև Արարատի վերջին մայրամուտը՝ մեկ թիմ, 24/7։",
+        "items": [
+          {
+            "title": "Օդանավակայանի դիմավորում և VIP տրանսֆեր",
+            "text": "Շքեղ ավտո, թռիչքի հետևում և ձեր անունով հանդիպում Զվարթնոցում (EVN)՝ 24/7։"
+          },
+          {
+            "title": "Հյուրանոցի ամրագրում",
+            "text": "Բուտիկ պալատներ, Երևանի հինգաստղանի հասցեներ և Դիլիջանի մեկուսի հանգիստ՝ հաստատված վայրէջքից առաջ։"
+          },
+          {
+            "title": "Անհատական և խմբային տուրեր",
+            "text": "Գառնի, Գեղարդ, Տաթևի ճոպանուղի, Սևան, Դիլիջան, գինու և գաստրո երթուղիներ՝ լիցենզավորված ուղեցույցով։"
+          },
+          {
+            "title": "Անհատական երթուղու պլանավորում",
+            "text": "Ասեք՝ ինչպես եք ճամփորդում։ Կկազմենք շաբաթ պատմության, բնության, գինու կամ արկածի շուրջ։"
+          }
+        ]
+      },
+      "tours": {
+        "kicker": "Ընտրված ճամփորդություններ",
+        "title": "Տուրեր և VIP փաթեթներ",
+        "subtitle": "Թափանցիկ մեկնարկային գներ։ Տրանսպորտը, ճաշն ու ուղեցույցը նշված են ամեն քարտում։",
+        "book": "Ամրագրել",
+        "from": "Սկսած",
+        "perPerson": "մեկ անձ",
+        "included": "Ներառված է",
+        "transport": "Տրանսպորտ",
+        "lunch": "Ճաշ",
+        "guide": "Ուղեցույց",
+        "hotel": "Հյուրանոց",
+        "transfer": "Օդանավակայանի տրանսֆեր",
+        "reviews": "կարծիք"
+      },
+      "transfers": {
+        "kicker": "Զվարթնոց EVN",
+        "title": "Օդանավակայանի տրանսֆերներ՝ ձեր ժամով",
+        "subtitle": "Հետևում ենք թռիչքին, սպասում ուշացմանը և տանում սյուիտ, ոչ թե մայթ։",
+        "seats": "ուղևոր",
+        "from": "Սկսած"
+      },
+      "hotels": {
+        "kicker": "Կացարան",
+        "title": "Ընտրված հյուրանոցներ և վիլլաներ",
+        "subtitle": "Նախընտրելի սակագներ Հայաստանի մտածված հասցեներում, և մասնավոր վիլլա, եթե քաղաքը պետք է միայն ձերը լինի։",
+        "night": "գիշեր",
+        "items": [
+          {
+            "name": "The Alexander, a Luxury Collection",
+            "place": "Երևան · Հանրապետության հրապարակ",
+            "note": "Հինգաստղանի դրոշակակիր՝ Օպերայի կողքին։"
+          },
+          {
+            "name": "Grand Hotel Yerevan",
+            "place": "Երևան · Աբովյան փողոց",
+            "note": "Արվեստով լի բուտիկ հյուրանոց՝ տանիքի լողավազանով։"
+          },
+          {
+            "name": "Tufenkian Old Dilijan",
+            "place": "Դիլիջանի ազգային պարկ",
+            "note": "Ժառանգական սենյակներ անտառային քաղաքում։"
+          }
+        ]
+      },
+      "about": {
+        "kicker": "Ուղղությունը",
+        "title": "Հայաստանը՝ էությամբ",
+        "body": "Աշխարհի առաջին քրիստոնյա պետությունը, 6000-ամյա գինու մշակույթ և ժայռի մեջ փորված վանքեր՝ փոքր ու անչափ հյուրընկալ երկրում։ Բացում ենք այն դռները, որոնց անկախ ճամփորդը հազվադեպ է հասնում։",
+        "facts": [
+          {
+            "value": "6,000+",
+            "label": "Տարի գինեգործություն"
+          },
+          {
+            "value": "301",
+            "label": "Առաջին քրիստոնյա պետություն"
+          },
+          {
+            "value": "4 ժ",
+            "label": "Երևանից Տաթև"
+          },
+          {
+            "value": "24/7",
+            "label": "Կոնսյերժը կապի մեջ է"
+          }
+        ]
+      },
+      "planner": {
+        "kicker": "Ուղևորության հաշվիչ",
+        "title": "Կազմեք ձեր շաբաթը",
+        "subtitle": "Չորս հարց։ Թափանցիկ գնահատական։ Ապա կոնսյերժը կպատասխանի մի քանի ժամում։",
+        "step": "Քայլ",
+        "of": "/",
+        "duration": "Քանի՞ գիշեր",
+        "party": "Խմբի չափը",
+        "interests": "Ի՞նչն է կանչում",
+        "estimate": "Ձեր գնահատականը",
+        "nights": "գիշեր",
+        "guests": "հյուր",
+        "next": "Շարունակել",
+        "back": "Հետ",
+        "perPerson": "մոտավոր՝ մեկ անձ",
+        "total": "մոտավոր ընդհանուր",
+        "includes": "Ներառում է մասնավոր վարորդ, ուղեցույց, միջին-լյուքս հյուրանոց, նախաճաշ և օդանավակայանի տրանսֆեր։",
+        "request": "Ուղարկել այս երթուղին",
+        "name": "Անուն ազգանուն",
+        "email": "Էլ. փոստ",
+        "phone": "Հեռախոս / WhatsApp",
+        "notes": "Նախընտրություններ, տոն, շարժունակություն…",
+        "send": "Ուղարկել կոնսյերժին",
+        "sent": "Ստացանք։ Շուտով կգրենք։",
+        "historical": "Պատմական",
+        "nature": "Բնություն",
+        "wine": "Գինի և սնունդ",
+        "adventure": "Արկած"
+      },
+      "contact": {
+        "kicker": "Միշտ կապի մեջ",
+        "title": "Ասեք՝ երբ եք վայրէջք կատարում",
+        "subtitle": "Գրեք ամսաթվերը և համարը. կվերադառնանք հյուրանոցի ամրագրումով և առաջին օրվա պլանով։",
+        "name": "Անուն",
+        "email": "Էլ. փոստ",
+        "phone": "Հեռախոս",
+        "dates": "Ժամանում — մեկնում",
+        "message": "Ինչպիսի՞ն պետք է լինի Հայաստանը",
+        "submit": "Պատվիրել զանգ",
+        "sent": "Շնորհակալություն։ Կզանգենք մի քանի ժամում։",
+        "call": "Զանգել Երևանի սեղանին",
+        "emailUs": "Գրել կոնսյերժին",
+        "hours": "24/7 WhatsApp և Telegram"
+      },
+      "footer": {
+        "blurb": "Ամբողջական VIP կոնսյերժ ժամանող ճամփորդների համար։ Դուք թռչում եք։ Մենք հյուրընկալում ենք։",
+        "rights": "Բոլոր իրավունքները պաշտպանված են։"
+      },
+      "modal": {
+        "title": "Ամրագրել այս ճամփորդությունը",
+        "guests": "Հյուրեր",
+        "date": "Ցանկալի ամսաթիվ",
+        "notes": "Նշումներ",
+        "notesPlaceholder": "Տոն, շարժունակություն, սենյակի ցանկություններ…",
+        "submit": "Ուղարկել ամրագրման հայտ",
+        "close": "Փակել",
+        "sent": "Հերթագրված է։ Կհաստատենք WhatsApp-ով։"
+      },
+      "chat": {
+        "kicker": "24/7 վիրտուալ կոնսյերժ",
+        "status": "Առցանց է",
+        "launcher": "Կոնսյերժ",
+        "welcome": "Բարի գալուստ։ Ես ձեր 24/7 վիրտուալ կոնսյերժն եմ։ Հարցրեք տուրերի, VIP տրանսֆերի, հյուրանոցների, գների կամ կապի մասին։",
+        "placeholder": "Տուր, տրանսֆեր, հյուրանոց, գին…",
+        "send": "Ուղարկել",
+        "thinking": "Կոնսյերժը գրում է",
+        "human": "Խոսել մարդու հետ / Կապ մենեջերի հետ WhatsApp-ով",
+        "handoff": "Իհարկե։ Հերթապահ մենեջերը հասանելի է շուրջօրյա. ընտրեք WhatsApp կամ Telegram։",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "close": "Փակել կոնսյերժը",
+        "open": "Բացել 24/7 վիրտուալ կոնսյերժը",
+        "suggestions": [
+          "Ի՞նչ տուրեր ունեք",
+          "Օդանավակայանի VIP տրանսֆերի գներ",
+          "Ո՞ր հյուրանոցներն եք ամրագրում",
+          "Signature Week-ի գինը"
+        ],
+        "draftWith": "Բարև, ուզում եմ խոսել մենեջերի հետ։ Հարցս՝ {question}",
+        "draftEmpty": "Բարև, ուզում եմ խոսել մենեջերի հետ Armenia Elite ուղևորության մասին։"
+      },
+      "bot": {
+        "greeting": "Բարև։ Ես Armenia Elite-ի վիրտուալ կոնսյերժն եմ, հերթապահ 24/7։ Հարցրեք տուրերի, Զվարթնոցի VIP տրանսֆերի, հյուրանոցների, գների կամ հեռախոսի ու փոստի մասին։",
+        "thanks": "Սիրով։ Ասեք՝ որ տուրը, տրանսֆերը, հյուրանոցը կամ գինն եք ուզում, կամ կապվեք մենեջերին ներքևի կոճակով։",
+        "name": "Ես Armenia Elite-ի վիրտուալ կոնսյերժն եմ, հերթապահ 24/7։ Մեջբերում եմ կայքի տուրերը, VIP տրանսֆերները, հյուրանոցներն ու գները։ Հեռախոս՝ {phone}։ Էլ. փոստ՝ {email}։",
+        "help": "Սիրով։ Դիմավորում ենք Զվարթնոցում, պահում հյուրանոցը և վարում մասնավոր տուրերը. դուք գնում եք միայն ավիատոմսը։\n• Օրվա տուրերը սկսվում են {low}-ից։ 7-օրյա շաբաթը՝ {week}-ից մեկ անձի համար։\n• Օդանավակայանի VIP ավտոները՝ {car}-ից։\n• Հյուրանոցներ՝ {hotels}։\nՀեռախոս՝ {phone}։ Էլ. փոստ՝ {email}։\nԳրեք տուր, ավտո կամ հյուրանոց, և կասեմ գինը։",
+        "toursIntro": "Ընտրված ճամփորդությունները՝ մեկնարկային գինը մեկ անձի համար.",
+        "cheapLead": "Կայքում ամենամատչելի օրվա տուրը.",
+        "priceNote": "Սրանք կայքի մեկնարկային սակագներն են՝ {code} արժույթով։",
+        "range": "Օրվա տուրերը սկսվում են {low}-ից։ {weekTitle} (7 օր)՝ {week}-ից մեկ անձի համար։",
+        "transferIntro": "Գները՝ Զվարթնոց (EVN) օդանավակայանից Երևանի հյուրանոց։",
+        "hotelNote": "Գիշերային սակագինը հաստատում ենք վայրէջքից առաջ։",
+        "signatureStay": "{title} փաթեթը սկսվում է {price}-ից մեկ անձի համար և ներառում է բուտիկ 5★ կացություն ու հանդիպում օդանավակայանում։",
+        "childSeat": "Մանկական նստատեղը խնդրում ենք Mercedes V-Class VIP-ի հետ։",
+        "contact": "Երևանի սեղանը աշխատում է շուրջօրյա։ Հեռախոս՝ {phone}։ Էլ. փոստ՝ {email}։ WhatsApp-ը և Telegram-ը նույնպես 24/7 են. ներքևի կոճակը բացում է զրույցը մենեջերի հետ։",
+        "plannerAsk": "Անհատական շաբաթը հաշվում ենք գիշերներով, հյուրերով և հետաքրքրություններով՝ նույն հաշվիչով, ինչ կայքում։ Գրեք, օրինակ՝ «5 գիշեր, 2 հոգի, գինի»։",
+        "plannerQuote": "{nights} գիշեր, {guests} հյուր ({interests})՝ մոտ {per} մեկ անձի համար, ընդամենը {total}։ {includes}",
+        "fallback": "«{question}» հարցի համար չեմ հորինում այն, ինչ կայքում չկա։\n{range}\nՀեռախոս՝ {phone}։ Էլ. փոստ՝ {email}։\nՀարցրեք կոնկրետ տուր, VIP տրանսֆեր, հյուրանոց կամ գին։"
+      }
+    },
+    "en": {
+      "brand": "Armenia Elite Tours & Concierge",
+      "brandShort": "Armenia Elite",
+      "brandTag": "Tours & Concierge",
+      "language": "Language",
+      "currency": "Currency",
+      "whatsappFloat": {
+        "label": "WhatsApp",
+        "message": "Hello, I am interested in your VIP concierge and tour services in Armenia."
+      },
+      "dateHint": "DD.MM.YYYY",
+      "search": {
+        "label": "Search",
+        "placeholder": "Tours, destinations, hotels",
+        "empty": "Nothing matches yet. Try a place, a hotel, or a tour.",
+        "tours": "Tours",
+        "destinations": "Destinations",
+        "hotels": "Hotels",
+        "close": "Close search",
+        "recent": "Recent searches",
+        "clearHistory": "Clear history"
+      },
+      "nav": {
+        "tours": "Tours",
+        "vip": "VIP Packages",
+        "transfer": "Airport Transfer",
+        "hotels": "Hotels",
+        "about": "About Armenia",
+        "contact": "Contact",
+        "cta": "Plan Your Trip",
+        "menu": "Menu",
+        "closeMenu": "Close menu"
+      },
+      "hero": {
+        "kicker": "All-Inclusive VIP Concierge",
+        "title": "Discover Armenia in First-Class Comfort",
+        "subtitle": "Airport Transfers • Handpicked Hotels • Bespoke Private Tours",
+        "body": "We meet you at the gate, move you in luxury, and curate every hour — you only buy the plane ticket."
+      },
+      "booking": {
+        "dates": "Travel dates",
+        "guests": "Guests",
+        "type": "Tour type",
+        "pickup": "Airport pickup",
+        "pickupYes": "Yes — EVN meet & greet",
+        "pickupNo": "Not needed",
+        "search": "Check availability",
+        "private": "Private",
+        "group": "Small group",
+        "vip": "VIP concierge"
+      },
+      "services": {
+        "kicker": "Why choose us",
+        "title": "One agency. Every detail handled.",
+        "subtitle": "From the jet bridge to the last sunset over Ararat — a single concierge team, 24/7.",
+        "items": [
+          {
+            "title": "Airport Pick-up & VIP Transfer",
+            "text": "Luxury cars, flight tracking, and a meet-and-greet with your name at Zvartnots (EVN) — 24/7."
+          },
+          {
+            "title": "Hotel & Accommodation Booking",
+            "text": "Boutique palaces, five-star Yerevan addresses, and secluded Dilijan retreats — confirmed before you land."
+          },
+          {
+            "title": "Private & Group Tours",
+            "text": "Garni, Geghard, Tatev Cable Car, Lake Sevan, Dilijan, gastro and wine routes — with licensed guides."
+          },
+          {
+            "title": "Custom Itinerary Planning",
+            "text": "Tell us how you travel. We design a tailor-made week around history, nature, wine, or adventure."
+          }
+        ]
+      },
+      "tours": {
+        "kicker": "Featured journeys",
+        "title": "Tours & VIP packages",
+        "subtitle": "Transparent starting prices. Transport, lunch, and guide shown on every card.",
+        "book": "Book Now",
+        "from": "From",
+        "perPerson": "per person",
+        "included": "Included",
+        "transport": "Transport",
+        "lunch": "Lunch",
+        "guide": "Guide",
+        "hotel": "Hotel",
+        "transfer": "Airport transfer",
+        "reviews": "reviews"
+      },
+      "transfers": {
+        "kicker": "Zvartnots EVN",
+        "title": "Airport transfers, on your clock",
+        "subtitle": "We watch your flight, wait through delays, and deliver you to the hotel suite — not the curb.",
+        "seats": "passengers",
+        "from": "From"
+      },
+      "hotels": {
+        "kicker": "Stay",
+        "title": "Handpicked hotels & villas",
+        "subtitle": "We hold preferred rates at Armenia’s most considered addresses — and private villas when you want the city to yourself.",
+        "night": "night",
+        "items": [
+          {
+            "name": "The Alexander, a Luxury Collection",
+            "place": "Yerevan · Republic Square",
+            "note": "Flagship five-star, walking distance to the Opera."
+          },
+          {
+            "name": "Grand Hotel Yerevan",
+            "place": "Yerevan · Abovyan Street",
+            "note": "Art-filled boutique grande dame with a rooftop pool."
+          },
+          {
+            "name": "Tufenkian Old Dilijan",
+            "place": "Dilijan National Park",
+            "note": "Heritage rooms in the forested spa town."
+          }
+        ]
+      },
+      "about": {
+        "kicker": "The destination",
+        "title": "Armenia, distilled",
+        "body": "The world’s first Christian nation, a 6,000-year wine culture, and monasteries carved into living rock — all within a compact, extraordinarily hospitable country. We open the doors that independent travel rarely reaches.",
+        "facts": [
+          {
+            "value": "6,000+",
+            "label": "Years of winemaking"
+          },
+          {
+            "value": "301 AD",
+            "label": "First Christian state"
+          },
+          {
+            "value": "4 hrs",
+            "label": "Yerevan to Tatev"
+          },
+          {
+            "value": "24/7",
+            "label": "Concierge on call"
+          }
+        ]
+      },
+      "planner": {
+        "kicker": "Trip calculator",
+        "title": "Build your custom week",
+        "subtitle": "Four questions. A transparent estimate. Then a concierge follows up within a few hours.",
+        "step": "Step",
+        "of": "of",
+        "duration": "How many nights?",
+        "party": "Party size",
+        "interests": "What calls you?",
+        "estimate": "Your estimate",
+        "nights": "nights",
+        "guests": "guests",
+        "next": "Continue",
+        "back": "Back",
+        "perPerson": "est. per person",
+        "total": "est. total stay",
+        "includes": "Includes private driver, licensed guide days, mid-luxury hotels, daily breakfast, and airport transfers.",
+        "request": "Request this itinerary",
+        "name": "Full name",
+        "email": "Email",
+        "phone": "Phone / WhatsApp",
+        "notes": "Preferences, celebrations, mobility needs…",
+        "send": "Send to concierge",
+        "sent": "Received. A host will write to you shortly.",
+        "historical": "Historical",
+        "nature": "Nature",
+        "wine": "Wine & food",
+        "adventure": "Adventure"
+      },
+      "contact": {
+        "kicker": "Always reachable",
+        "title": "Tell us when you land",
+        "subtitle": "Share dates and a number — we return with a hotel hold and a first-day plan.",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "dates": "Arrival — departure",
+        "message": "How should Armenia feel?",
+        "submit": "Request a callback",
+        "sent": "Thank you. We will call you within a few hours.",
+        "call": "Call Yerevan desk",
+        "emailUs": "Email concierge",
+        "hours": "24/7 WhatsApp & Telegram"
+      },
+      "footer": {
+        "blurb": "All-inclusive VIP concierge for inbound travelers. You fly. We host.",
+        "rights": "All rights reserved."
+      },
+      "modal": {
+        "title": "Reserve this journey",
+        "guests": "Guests",
+        "date": "Preferred date",
+        "notes": "Notes",
+        "notesPlaceholder": "Celebrations, mobility, room wishes…",
+        "submit": "Request reservation",
+        "close": "Close",
+        "sent": "Reserved in our queue. We confirm by WhatsApp."
+      },
+      "chat": {
+        "kicker": "24/7 Virtual Concierge",
+        "status": "Online now",
+        "launcher": "Concierge",
+        "welcome": "Welcome. I’m your 24/7 virtual concierge. Ask about Armenia tours, airport VIP transfers, hotels, prices, or how to reach us.",
+        "placeholder": "Tours, transfers, hotels, prices…",
+        "send": "Send",
+        "thinking": "Concierge is writing",
+        "human": "Talk to Human / Contact Manager via WhatsApp",
+        "handoff": "Of course. A duty manager is available around the clock — choose WhatsApp or Telegram and I’ll open the chat.",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "close": "Close concierge",
+        "open": "Open 24/7 virtual concierge",
+        "suggestions": [
+          "What tours do you offer?",
+          "Airport VIP transfer prices",
+          "Which hotels do you book?",
+          "Signature Week price"
+        ],
+        "draftWith": "Hello, I’d like to speak with a manager. My question: {question}",
+        "draftEmpty": "Hello, I’d like to speak with a manager about an Armenia Elite trip."
+      },
+      "bot": {
+        "greeting": "Hello. I’m the Armenia Elite virtual concierge, on duty 24/7. Ask me about private tours, Zvartnots VIP transfers, hotels, prices, or our phone and email. A manager is one tap away on the button below.",
+        "thanks": "With pleasure. Tell me which tour, transfer, hotel, or price you want next — or reach a manager with the button below.",
+        "name": "I’m the Armenia Elite virtual concierge, on duty 24/7. I quote the tours, VIP transfers, hotels, and prices on this site. Phone {phone}. Email {email}.",
+        "help": "With pleasure. We meet you at Zvartnots, hold the hotel, and run the private tours — you only buy the plane ticket.\n• Day tours start at {low}. The 7-day Signature Week starts at {week} per person.\n• Airport VIP cars start at {car}.\n• Hotels: {hotels}.\nPhone {phone}. Email {email}.\nName a tour, a car, or a hotel and I’ll quote it.",
+        "toursIntro": "Featured journeys, with starting prices per person:",
+        "cheapLead": "Our lowest published day tour:",
+        "priceNote": "These are the starting rates published on this site, shown in {code}.",
+        "range": "Day tours start at {low}. {weekTitle} (7 days) starts at {week} per person.",
+        "transferIntro": "Fares below are Zvartnots (EVN) to a Yerevan hotel.",
+        "hotelNote": "Nightly rates are confirmed before you land.",
+        "signatureStay": "{title} starts at {price} per person and includes boutique five-star stays plus an airport meet-and-greet.",
+        "childSeat": "Child seats are available on request with the Mercedes V-Class VIP.",
+        "contact": "The Yerevan desk is on call around the clock. Phone {phone}. Email {email}. WhatsApp and Telegram are staffed 24/7 — the button below opens a chat with a manager.",
+        "plannerAsk": "A custom week is priced from nights, party size, and interests, using the same calculator as this page. Tell me something like “5 nights, 2 guests, wine”.",
+        "plannerQuote": "{nights} nights, {guests} guests ({interests}): about {per} per person, {total} total. {includes}",
+        "fallback": "About “{question}”: I answer from this site, so I won’t invent what we don’t publish.\n{range}\nPhone {phone}. Email {email}.\nAsk for a specific tour, VIP transfer, hotel, or price."
+      }
+    },
+    "ru": {
+      "brand": "Armenia Elite Tours & Concierge",
+      "brandShort": "Armenia Elite",
+      "brandTag": "Туры и консьерж",
+      "language": "Язык",
+      "currency": "Валюта",
+      "whatsappFloat": {
+        "label": "WhatsApp",
+        "message": "Здравствуйте, меня интересуют ваши VIP-консьерж и туры по Армении."
+      },
+      "dateHint": "ДД.ММ.ГГГГ",
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Туры, места, отели",
+        "empty": "Ничего не найдено. Попробуйте место, отель или тур.",
+        "tours": "Туры",
+        "destinations": "Места",
+        "hotels": "Отели",
+        "close": "Закрыть поиск",
+        "recent": "Недавние запросы",
+        "clearHistory": "Очистить историю"
+      },
+      "nav": {
+        "tours": "Туры",
+        "vip": "VIP-пакеты",
+        "transfer": "Трансфер",
+        "hotels": "Отели",
+        "about": "Об Армении",
+        "contact": "Контакты",
+        "cta": "Спланировать поездку",
+        "menu": "Меню",
+        "closeMenu": "Закрыть меню"
+      },
+      "hero": {
+        "kicker": "Всё включено: VIP-консьерж",
+        "title": "Откройте Армению с комфортом первого класса",
+        "subtitle": "Трансферы • Отобранные отели • Частные туры",
+        "body": "Встречаем у трапа, везём в люксе и собираем каждый час — вы покупаете только авиабилет."
+      },
+      "booking": {
+        "dates": "Даты поездки",
+        "guests": "Гости",
+        "type": "Тип тура",
+        "pickup": "Встреча в аэропорту",
+        "pickupYes": "Да — встреча в EVN",
+        "pickupNo": "Не нужно",
+        "search": "Проверить наличие",
+        "private": "Частный",
+        "group": "Малая группа",
+        "vip": "VIP-консьерж"
+      },
+      "services": {
+        "kicker": "Почему мы",
+        "title": "Одно агентство. Каждая деталь на нас.",
+        "subtitle": "От телетрапа до последнего заката над Араратом — одна команда, 24/7.",
+        "items": [
+          {
+            "title": "Встреча и VIP-трансфер",
+            "text": "Люксовые авто, слежение за рейсом и табличка с вашим именем в Звартноце (EVN) — 24/7."
+          },
+          {
+            "title": "Бронирование отелей",
+            "text": "Бутик-дворцы, пятизвёздочный Ереван и уединённый Дилижан — подтвердим до прилёта."
+          },
+          {
+            "title": "Частные и групповые туры",
+            "text": "Гарни, Гегард, канатная дорога Татев, Севан, Дилижан, вино и гастро — с лицензированным гидом."
+          },
+          {
+            "title": "Индивидуальный маршрут",
+            "text": "Расскажите, как вы путешествуете. Соберём неделю вокруг истории, природы, вина или приключений."
+          }
+        ]
+      },
+      "tours": {
+        "kicker": "Избранные маршруты",
+        "title": "Туры и VIP-пакеты",
+        "subtitle": "Прозрачные стартовые цены. Транспорт, обед и гид указаны на каждой карточке.",
+        "book": "Забронировать",
+        "from": "От",
+        "perPerson": "с человека",
+        "included": "Включено",
+        "transport": "Транспорт",
+        "lunch": "Обед",
+        "guide": "Гид",
+        "hotel": "Отель",
+        "transfer": "Трансфер из аэропорта",
+        "reviews": "отзывов"
+      },
+      "transfers": {
+        "kicker": "Звартноц EVN",
+        "title": "Трансферы по вашему расписанию",
+        "subtitle": "Следим за рейсом, ждём задержку и везём в сьют, а не на бордюр.",
+        "seats": "пассажиров",
+        "from": "От"
+      },
+      "hotels": {
+        "kicker": "Проживание",
+        "title": "Отели и виллы, отобранные вручную",
+        "subtitle": "Преференциальные тарифы по лучшим адресам Армении и частная вилла, если город должен быть только вашим.",
+        "night": "ночь",
+        "items": [
+          {
+            "name": "The Alexander, a Luxury Collection",
+            "place": "Ереван · Площадь Республики",
+            "note": "Флагманская пятёрка в шаге от Оперы."
+          },
+          {
+            "name": "Grand Hotel Yerevan",
+            "place": "Ереван · улица Абовяна",
+            "note": "Бутик с искусством и бассейном на крыше."
+          },
+          {
+            "name": "Tufenkian Old Dilijan",
+            "place": "Дилижанский нацпарк",
+            "note": "Исторические номера в лесном курорте."
+          }
+        ]
+      },
+      "about": {
+        "kicker": "Направление",
+        "title": "Армения, по существу",
+        "body": "Первое христианское государство, 6000 лет вина и монастыри, высеченные в скале, — в компактной и необычайно гостеприимной стране. Мы открываем двери, до которых самостоятельный путешественник редко доходит.",
+        "facts": [
+          {
+            "value": "6 000+",
+            "label": "Лет виноделия"
+          },
+          {
+            "value": "301",
+            "label": "Первое христианское государство"
+          },
+          {
+            "value": "4 ч",
+            "label": "Ереван — Татев"
+          },
+          {
+            "value": "24/7",
+            "label": "Консьерж на связи"
+          }
+        ]
+      },
+      "planner": {
+        "kicker": "Калькулятор поездки",
+        "title": "Соберите свою неделю",
+        "subtitle": "Четыре вопроса. Прозрачная оценка. Затем консьерж ответит в течение нескольких часов.",
+        "step": "Шаг",
+        "of": "из",
+        "duration": "Сколько ночей?",
+        "party": "Размер компании",
+        "interests": "Что вас зовёт?",
+        "estimate": "Ваша оценка",
+        "nights": "ночей",
+        "guests": "гостей",
+        "next": "Далее",
+        "back": "Назад",
+        "perPerson": "оценка с человека",
+        "total": "оценка за всю поездку",
+        "includes": "Включает частного водителя, дни гида, отель среднего люкса, завтрак и трансфер из аэропорта.",
+        "request": "Запросить этот маршрут",
+        "name": "Полное имя",
+        "email": "Эл. почта",
+        "phone": "Телефон / WhatsApp",
+        "notes": "Предпочтения, праздник, мобильность…",
+        "send": "Отправить консьержу",
+        "sent": "Получили. Хозяин напишет вам вскоре.",
+        "historical": "История",
+        "nature": "Природа",
+        "wine": "Вино и кухня",
+        "adventure": "Приключения"
+      },
+      "contact": {
+        "kicker": "Всегда на связи",
+        "title": "Напишите, когда прилетаете",
+        "subtitle": "Даты и номер — вернёмся с бронью отеля и планом первого дня.",
+        "name": "Имя",
+        "email": "Эл. почта",
+        "phone": "Телефон",
+        "dates": "Прилёт — вылет",
+        "message": "Какой должна быть Армения?",
+        "submit": "Заказать звонок",
+        "sent": "Спасибо. Перезвоним в течение нескольких часов.",
+        "call": "Позвонить в Ереван",
+        "emailUs": "Написать консьержу",
+        "hours": "WhatsApp и Telegram 24/7"
+      },
+      "footer": {
+        "blurb": "VIP-консьерж «всё включено» для прилетающих. Вы летите. Мы принимаем.",
+        "rights": "Все права защищены."
+      },
+      "modal": {
+        "title": "Забронировать это путешествие",
+        "guests": "Гости",
+        "date": "Желаемая дата",
+        "notes": "Заметки",
+        "notesPlaceholder": "Праздник, мобильность, пожелания к номеру…",
+        "submit": "Отправить заявку",
+        "close": "Закрыть",
+        "sent": "В очереди. Подтвердим в WhatsApp."
+      },
+      "chat": {
+        "kicker": "Виртуальный консьерж 24/7",
+        "status": "На связи",
+        "launcher": "Консьерж",
+        "welcome": "Добро пожаловать. Я ваш виртуальный консьерж, на связи 24/7. Спросите о турах, VIP-трансфере, отелях, ценах или контактах.",
+        "placeholder": "Тур, трансфер, отель, цена…",
+        "send": "Отправить",
+        "thinking": "Консьерж пишет",
+        "human": "Связаться с менеджером в WhatsApp",
+        "handoff": "Конечно. Дежурный менеджер на связи круглосуточно — выберите WhatsApp или Telegram.",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "close": "Закрыть консьержа",
+        "open": "Открыть виртуального консьержа 24/7",
+        "suggestions": [
+          "Какие туры у вас есть?",
+          "Цены на VIP-трансфер из аэропорта",
+          "Какие отели вы бронируете?",
+          "Цена фирменной недели"
+        ],
+        "draftWith": "Здравствуйте, хочу поговорить с менеджером. Мой вопрос: {question}",
+        "draftEmpty": "Здравствуйте, хочу поговорить с менеджером о поездке с Armenia Elite."
+      },
+      "bot": {
+        "greeting": "Здравствуйте. Я виртуальный консьерж Armenia Elite, на связи 24/7. Спросите о частных турах, VIP-трансфере из Звартноца, отелях, ценах или наших контактах.",
+        "thanks": "Пожалуйста. Напишите, какой тур, трансфер, отель или цену разобрать дальше — или откройте чат с менеджером кнопкой ниже.",
+        "name": "Я виртуальный консьерж Armenia Elite, на связи 24/7. Называю туры, VIP-трансферы, отели и цены с этого сайта. Телефон: {phone}. Почта: {email}.",
+        "help": "С удовольствием. Встречаем в Звартноце, держим отель и ведём частные туры — вы покупаете только авиабилет.\n• Дневные туры от {low}. Фирменная неделя (7 дней) от {week} с человека.\n• VIP-авто из аэропорта от {car}.\n• Отели: {hotels}.\nТелефон: {phone}. Почта: {email}.\nНазовите тур, машину или отель — назову цену.",
+        "toursIntro": "Избранные маршруты, стартовая цена с человека:",
+        "cheapLead": "Самый доступный дневной тур на сайте:",
+        "priceNote": "Это стартовые цены с сайта, в {code}.",
+        "range": "Дневные туры начинаются от {low}. {weekTitle} (7 дней) — от {week} с человека.",
+        "transferIntro": "Тарифы — от Звартноца (EVN) до отеля в Ереване.",
+        "hotelNote": "Ночной тариф подтверждаем до прилёта.",
+        "signatureStay": "{title} начинается от {price} с человека и включает бутик 5★ и встречу в аэропорту.",
+        "childSeat": "Детское кресло можно заказать к Mercedes V-Class VIP.",
+        "contact": "Стол в Ереване на связи круглосуточно. Телефон: {phone}. Почта: {email}. WhatsApp и Telegram тоже 24/7 — кнопка ниже откроет чат с менеджером.",
+        "plannerAsk": "Индивидуальная неделя считается по ночам, гостям и интересам — той же моделью, что калькулятор на сайте. Напишите, например: «5 ночей, 2 гостя, вино».",
+        "plannerQuote": "{nights} ночей, {guests} гостей ({interests}): около {per} с человека, всего {total}. {includes}",
+        "fallback": "По вопросу «{question}» не буду выдумывать то, чего нет на сайте.\n{range}\nТелефон: {phone}. Почта: {email}.\nСпросите конкретный тур, VIP-трансфер, отель или цену."
+      }
+    },
+    "zh": {
+      "brand": "Armenia Elite Tours & Concierge",
+      "brandShort": "Armenia Elite",
+      "brandTag": "旅程与礼宾",
+      "language": "语言",
+      "currency": "货币",
+      "whatsappFloat": {
+        "label": "WhatsApp",
+        "message": "您好，我对你们在亚美尼亚的VIP礼宾与行程服务感兴趣。"
+      },
+      "dateHint": "YYYY-MM-DD",
+      "search": {
+        "label": "搜索",
+        "placeholder": "行程、目的地、酒店",
+        "empty": "暂无匹配。试试目的地、酒店或行程。",
+        "tours": "行程",
+        "destinations": "目的地",
+        "hotels": "酒店",
+        "close": "关闭搜索",
+        "recent": "最近搜索",
+        "clearHistory": "清除历史"
+      },
+      "nav": {
+        "tours": "行程",
+        "vip": "VIP 套餐",
+        "transfer": "机场接送",
+        "hotels": "酒店",
+        "about": "关于亚美尼亚",
+        "contact": "联系",
+        "cta": "规划行程",
+        "menu": "菜单",
+        "closeMenu": "关闭菜单"
+      },
+      "hero": {
+        "kicker": "全包式 VIP 礼宾",
+        "title": "以头等舒适探索亚美尼亚",
+        "subtitle": "机场接送 • 精选酒店 • 私人定制行程",
+        "body": "我们在登机口迎接您，以豪华方式接送，并安排每一小时——您只需购买机票。"
+      },
+      "booking": {
+        "dates": "出行日期",
+        "guests": "人数",
+        "type": "行程类型",
+        "pickup": "机场接机",
+        "pickupYes": "需要 — 埃里温机场迎宾",
+        "pickupNo": "不需要",
+        "search": "查询可订",
+        "private": "私人",
+        "group": "小团",
+        "vip": "VIP 礼宾"
+      },
+      "services": {
+        "kicker": "为何选择我们",
+        "title": "一家机构，照顾每一处细节。",
+        "subtitle": "从廊桥到阿拉拉特的最后一次日落——同一支礼宾团队，全天候。",
+        "items": [
+          {
+            "title": "机场接机与 VIP 接送",
+            "text": "豪华车辆、航班跟踪，以及在兹瓦尔特诺茨（EVN）举名牌迎接——全天候。"
+          },
+          {
+            "title": "酒店与住宿预订",
+            "text": "精品宫殿、埃里温五星地址与迪利然静谧度假——落地前确认。"
+          },
+          {
+            "title": "私人与小团行程",
+            "text": "加尼、格加尔德、塔泰夫索道、塞凡湖、迪利然、美酒与美食路线——持证导游。"
+          },
+          {
+            "title": "定制行程规划",
+            "text": "告诉我们您如何旅行。我们围绕历史、自然、美酒或探险设计一周。"
+          }
+        ]
+      },
+      "tours": {
+        "kicker": "精选旅程",
+        "title": "行程与 VIP 套餐",
+        "subtitle": "起步价透明。交通、午餐与导游标在每张卡片上。",
+        "book": "立即预订",
+        "from": "起价",
+        "perPerson": "每人",
+        "included": "包含",
+        "transport": "交通",
+        "lunch": "午餐",
+        "guide": "导游",
+        "hotel": "酒店",
+        "transfer": "机场接送",
+        "reviews": "条评价"
+      },
+      "transfers": {
+        "kicker": "兹瓦尔特诺茨 EVN",
+        "title": "按您的时间接送",
+        "subtitle": "我们跟踪航班、等候延误，并把您送到酒店套房，而不是路边。",
+        "seats": "位乘客",
+        "from": "起价"
+      },
+      "hotels": {
+        "kicker": "住宿",
+        "title": "精选酒店与别墅",
+        "subtitle": "我们在亚美尼亚最讲究的地址持有优惠价；若您希望独享城市，也可安排私人别墅。",
+        "night": "晚",
+        "items": [
+          {
+            "name": "The Alexander, a Luxury Collection",
+            "place": "埃里温 · 共和国广场",
+            "note": "旗舰五星，步行即到歌剧院。"
+          },
+          {
+            "name": "Grand Hotel Yerevan",
+            "place": "埃里温 · 阿博维扬街",
+            "note": "充满艺术的精品酒店，带屋顶泳池。"
+          },
+          {
+            "name": "Tufenkian Old Dilijan",
+            "place": "迪利然国家公园",
+            "note": "森林温泉小镇中的历史客房。"
+          }
+        ]
+      },
+      "about": {
+        "kicker": "目的地",
+        "title": "亚美尼亚，精华",
+        "body": "世界上第一个基督教国家、六千年葡萄酒文化，以及凿入岩石的修道院——都在一个紧凑而极其好客的国家里。我们打开独自旅行很少抵达的门。",
+        "facts": [
+          {
+            "value": "6000+",
+            "label": "年酿酒史"
+          },
+          {
+            "value": "公元301年",
+            "label": "第一个基督教国家"
+          },
+          {
+            "value": "4小时",
+            "label": "埃里温至塔泰夫"
+          },
+          {
+            "value": "24/7",
+            "label": "礼宾随时在线"
+          }
+        ]
+      },
+      "planner": {
+        "kicker": "行程计算器",
+        "title": "定制您的一周",
+        "subtitle": "四个问题。一份透明估价。礼宾会在数小时内跟进。",
+        "step": "步骤",
+        "of": "/",
+        "duration": "住几晚？",
+        "party": "人数",
+        "interests": "什么在召唤您？",
+        "estimate": "您的估价",
+        "nights": "晚",
+        "guests": "位客人",
+        "next": "继续",
+        "back": "返回",
+        "perPerson": "估计每人",
+        "total": "估计总计",
+        "includes": "包含私人司机、持证导游日、中高端酒店、每日早餐和机场接送。",
+        "request": "申请此行程",
+        "name": "姓名",
+        "email": "电子邮箱",
+        "phone": "电话 / WhatsApp",
+        "notes": "偏好、庆典、行动需要…",
+        "send": "发给礼宾",
+        "sent": "已收到。主人很快会写信给您。",
+        "historical": "历史",
+        "nature": "自然",
+        "wine": "美酒美食",
+        "adventure": "探险"
+      },
+      "contact": {
+        "kicker": "始终可达",
+        "title": "告诉我们您何时降落",
+        "subtitle": "留下日期和号码——我们会回复酒店预留和第一天安排。",
+        "name": "姓名",
+        "email": "电子邮箱",
+        "phone": "电话",
+        "dates": "抵达 — 离开",
+        "message": "您希望亚美尼亚是什么感觉？",
+        "submit": "请求回电",
+        "sent": "谢谢。我们将在数小时内致电。",
+        "call": "致电埃里温台",
+        "emailUs": "写信给礼宾",
+        "hours": "WhatsApp 与 Telegram 全天候"
+      },
+      "footer": {
+        "blurb": "为入境旅客提供的全包 VIP 礼宾。您飞行。我们款待。",
+        "rights": "版权所有。"
+      },
+      "modal": {
+        "title": "预订此旅程",
+        "guests": "人数",
+        "date": "首选日期",
+        "notes": "备注",
+        "notesPlaceholder": "庆典、行动需要、房间愿望…",
+        "submit": "提交预订",
+        "close": "关闭",
+        "sent": "已进入队列。我们将通过 WhatsApp 确认。"
+      },
+      "chat": {
+        "kicker": "全天候虚拟礼宾",
+        "status": "在线",
+        "launcher": "礼宾",
+        "welcome": "欢迎。我是您的全天候虚拟礼宾。请问行程、VIP 接送、酒店、价格或联系方式。",
+        "placeholder": "行程、接送、酒店、价格…",
+        "send": "发送",
+        "thinking": "礼宾正在输入",
+        "human": "转人工 / 通过 WhatsApp 联系经理",
+        "handoff": "当然。值班经理全天候在线——请选择 WhatsApp 或 Telegram。",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "close": "关闭礼宾",
+        "open": "打开全天候虚拟礼宾",
+        "suggestions": [
+          "你们有哪些行程？",
+          "机场 VIP 接送价格",
+          "你们预订哪些酒店？",
+          "签名周的价格"
+        ],
+        "draftWith": "您好，我想与经理通话。我的问题：{question}",
+        "draftEmpty": "您好，我想与经理谈谈 Armenia Elite 的行程。"
+      },
+      "bot": {
+        "greeting": "您好。我是 Armenia Elite 的虚拟礼宾，全天候在线。可以询问私人行程、兹瓦尔特诺茨 VIP 接送、酒店、价格或电话与邮箱。",
+        "thanks": "乐意效劳。请告诉我下一步想了解哪项行程、接送、酒店或价格，或用下方按钮联系经理。",
+        "name": "我是 Armenia Elite 的虚拟礼宾，全天候在线。我根据本站公布的行程、VIP 接送、酒店和价格作答。电话 {phone}。邮箱 {email}。",
+        "help": "乐意效劳。我们在兹瓦尔特诺茨迎接您、预留酒店并带领私人行程——您只需购买机票。\n• 一日行程起价 {low}。七日签名周起价 {week}（每人）。\n• 机场 VIP 车辆起价 {car}。\n• 酒店：{hotels}。\n电话 {phone}。邮箱 {email}。\n说出一项行程、车型或酒店，我会报价。",
+        "toursIntro": "精选旅程，每人起步价：",
+        "cheapLead": "本站公布的最低一日行程：",
+        "priceNote": "以下为本站公布的起步价，货币为 {code}。",
+        "range": "一日行程起价 {low}。{weekTitle}（7 天）起价 {week}（每人）。",
+        "transferIntro": "以下价格为兹瓦尔特诺茨（EVN）至埃里温酒店。",
+        "hotelNote": "每晚房价会在您降落前确认。",
+        "signatureStay": "{title} 起价 {price}（每人），含精品五星住宿与机场迎宾。",
+        "childSeat": "奔驰 V 级 VIP 可应要求提供儿童座椅。",
+        "contact": "埃里温台全天候值班。电话 {phone}。邮箱 {email}。WhatsApp 与 Telegram 亦为全天候——下方按钮可打开与经理的对话。",
+        "plannerAsk": "定制一周按晚数、人数和兴趣计价，与本页计算器相同。例如写“5 晚，2 人，美酒”。",
+        "plannerQuote": "{nights} 晚，{guests} 位客人（{interests}）：约每人 {per}，合计 {total}。{includes}",
+        "fallback": "关于“{question}”：本站没有相应页面，我不会编造。\n{range}\n电话 {phone}。邮箱 {email}。\n请询问具体行程、VIP 接送、酒店或价格。"
+      }
+    },
+    "fr": {
+      "brand": "Armenia Elite Tours & Concierge",
+      "brandShort": "Armenia Elite",
+      "brandTag": "Circuits et conciergerie",
+      "language": "Langue",
+      "currency": "Devise",
+      "whatsappFloat": {
+        "label": "WhatsApp",
+        "message": "Bonjour, je suis intéressé par vos services de conciergerie VIP et de circuits en Arménie."
+      },
+      "dateHint": "JJ.MM.AAAA",
+      "search": {
+        "label": "Recherche",
+        "placeholder": "Circuits, destinations, hôtels",
+        "empty": "Aucun résultat. Essayez un lieu, un hôtel ou un circuit.",
+        "tours": "Circuits",
+        "destinations": "Destinations",
+        "hotels": "Hôtels",
+        "close": "Fermer la recherche",
+        "recent": "Recherches récentes",
+        "clearHistory": "Effacer l'historique"
+      },
+      "nav": {
+        "tours": "Circuits",
+        "vip": "Forfaits VIP",
+        "transfer": "Transfert aéroport",
+        "hotels": "Hôtels",
+        "about": "L’Arménie",
+        "contact": "Contact",
+        "cta": "Préparer le voyage",
+        "menu": "Menu",
+        "closeMenu": "Fermer le menu"
+      },
+      "hero": {
+        "kicker": "Conciergerie VIP tout compris",
+        "title": "Découvrez l’Arménie dans un confort de première classe",
+        "subtitle": "Transferts aéroport • Hôtels choisis • Circuits privés",
+        "body": "Nous vous accueillons à la porte, vous conduisons dans le luxe et organisons chaque heure — vous n’achetez que le billet d’avion."
+      },
+      "booking": {
+        "dates": "Dates du voyage",
+        "guests": "Voyageurs",
+        "type": "Type de circuit",
+        "pickup": "Prise en charge aéroport",
+        "pickupYes": "Oui — accueil à EVN",
+        "pickupNo": "Pas nécessaire",
+        "search": "Vérifier la disponibilité",
+        "private": "Privé",
+        "group": "Petit groupe",
+        "vip": "Conciergerie VIP"
+      },
+      "services": {
+        "kicker": "Pourquoi nous",
+        "title": "Une seule agence. Chaque détail est pris en charge.",
+        "subtitle": "De la passerelle au dernier coucher de soleil sur l’Ararat — une équipe, 24 h/24.",
+        "items": [
+          {
+            "title": "Accueil et transfert VIP",
+            "text": "Voitures de luxe, suivi de vol et pancarte à votre nom à Zvartnots (EVN) — 24 h/24."
+          },
+          {
+            "title": "Réservation d’hôtels",
+            "text": "Palais boutique, adresses cinq étoiles à Erevan et retraites à Dilijan — confirmés avant l’atterrissage."
+          },
+          {
+            "title": "Circuits privés et en petit groupe",
+            "text": "Garni, Geghard, téléphérique de Tatev, Sevan, Dilijan, routes vin et gastro — avec guides licenciés."
+          },
+          {
+            "title": "Itinéraire sur mesure",
+            "text": "Dites-nous comment vous voyagez. Nous composons une semaine autour de l’histoire, de la nature, du vin ou de l’aventure."
+          }
+        ]
+      },
+      "tours": {
+        "kicker": "Voyages choisis",
+        "title": "Circuits et forfaits VIP",
+        "subtitle": "Prix de départ transparents. Transport, déjeuner et guide figurent sur chaque carte.",
+        "book": "Réserver",
+        "from": "Dès",
+        "perPerson": "par personne",
+        "included": "Inclus",
+        "transport": "Transport",
+        "lunch": "Déjeuner",
+        "guide": "Guide",
+        "hotel": "Hôtel",
+        "transfer": "Transfert aéroport",
+        "reviews": "avis"
+      },
+      "transfers": {
+        "kicker": "Zvartnots EVN",
+        "title": "Transferts à votre heure",
+        "subtitle": "Nous suivons votre vol, attendons les retards et vous menons à la suite, pas au trottoir.",
+        "seats": "passagers",
+        "from": "Dès"
+      },
+      "hotels": {
+        "kicker": "Séjour",
+        "title": "Hôtels et villas choisis à la main",
+        "subtitle": "Tarifs préférentiels dans les plus belles adresses d’Arménie, et une villa privée si la ville doit être à vous seuls.",
+        "night": "nuit",
+        "items": [
+          {
+            "name": "The Alexander, a Luxury Collection",
+            "place": "Erevan · Place de la République",
+            "note": "Cinq étoiles phare, à deux pas de l’Opéra."
+          },
+          {
+            "name": "Grand Hotel Yerevan",
+            "place": "Erevan · rue Abovyan",
+            "note": "Boutique chargée d’art, avec piscine sur le toit."
+          },
+          {
+            "name": "Tufenkian Old Dilijan",
+            "place": "Parc national de Dilijan",
+            "note": "Chambres patrimoniales dans la ville thermale forestière."
+          }
+        ]
+      },
+      "about": {
+        "kicker": "La destination",
+        "title": "L’Arménie, en essence",
+        "body": "La première nation chrétienne, six mille ans de vin et des monastères creusés dans le roc — dans un pays compact et extraordinairement hospitalier. Nous ouvrons les portes que le voyage indépendant atteint rarement.",
+        "facts": [
+          {
+            "value": "6 000+",
+            "label": "Ans de vin"
+          },
+          {
+            "value": "301",
+            "label": "Premier État chrétien"
+          },
+          {
+            "value": "4 h",
+            "label": "Erevan — Tatev"
+          },
+          {
+            "value": "24 h/24",
+            "label": "Concierge joignable"
+          }
+        ]
+      },
+      "planner": {
+        "kicker": "Calculateur de voyage",
+        "title": "Composez votre semaine",
+        "subtitle": "Quatre questions. Une estimation claire. Puis un concierge répond sous quelques heures.",
+        "step": "Étape",
+        "of": "sur",
+        "duration": "Combien de nuits ?",
+        "party": "Taille du groupe",
+        "interests": "Qu’est-ce qui vous appelle ?",
+        "estimate": "Votre estimation",
+        "nights": "nuits",
+        "guests": "voyageurs",
+        "next": "Continuer",
+        "back": "Retour",
+        "perPerson": "est. par personne",
+        "total": "est. séjour total",
+        "includes": "Comprend chauffeur privé, jours de guide, hôtel mi-luxe, petit-déjeuner et transferts aéroport.",
+        "request": "Demander cet itinéraire",
+        "name": "Nom complet",
+        "email": "E-mail",
+        "phone": "Téléphone / WhatsApp",
+        "notes": "Préférences, fête, mobilité…",
+        "send": "Envoyer au concierge",
+        "sent": "Reçu. Un hôte vous écrira bientôt.",
+        "historical": "Histoire",
+        "nature": "Nature",
+        "wine": "Vin et table",
+        "adventure": "Aventure"
+      },
+      "contact": {
+        "kicker": "Toujours joignable",
+        "title": "Dites-nous quand vous atterrissez",
+        "subtitle": "Dates et numéro — nous revenons avec une option d’hôtel et le plan du premier jour.",
+        "name": "Nom",
+        "email": "E-mail",
+        "phone": "Téléphone",
+        "dates": "Arrivée — départ",
+        "message": "Quelle Arménie souhaitez-vous ?",
+        "submit": "Demander un rappel",
+        "sent": "Merci. Nous vous appelons sous quelques heures.",
+        "call": "Appeler le bureau d’Erevan",
+        "emailUs": "Écrire au concierge",
+        "hours": "WhatsApp et Telegram 24 h/24"
+      },
+      "footer": {
+        "blurb": "Conciergerie VIP tout compris pour les voyageurs entrants. Vous volez. Nous recevons.",
+        "rights": "Tous droits réservés."
+      },
+      "modal": {
+        "title": "Réserver ce voyage",
+        "guests": "Voyageurs",
+        "date": "Date souhaitée",
+        "notes": "Notes",
+        "notesPlaceholder": "Fête, mobilité, souhaits de chambre…",
+        "submit": "Demander la réservation",
+        "close": "Fermer",
+        "sent": "Dans notre file. Nous confirmons par WhatsApp."
+      },
+      "chat": {
+        "kicker": "Concierge virtuel 24 h/24",
+        "status": "En ligne",
+        "launcher": "Concierge",
+        "welcome": "Bienvenue. Je suis votre concierge virtuel, 24 h/24. Demandez les circuits, transferts VIP, hôtels, prix ou coordonnées.",
+        "placeholder": "Circuit, transfert, hôtel, prix…",
+        "send": "Envoyer",
+        "thinking": "Le concierge écrit",
+        "human": "Parler à un humain / Contacter le manager via WhatsApp",
+        "handoff": "Bien sûr. Un manager de garde est disponible en permanence — choisissez WhatsApp ou Telegram.",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "close": "Fermer le concierge",
+        "open": "Ouvrir le concierge virtuel 24 h/24",
+        "suggestions": [
+          "Quels circuits proposez-vous ?",
+          "Prix des transferts VIP",
+          "Quels hôtels réservez-vous ?",
+          "Prix de la semaine signature"
+        ],
+        "draftWith": "Bonjour, je souhaite parler à un manager. Ma question : {question}",
+        "draftEmpty": "Bonjour, je souhaite parler à un manager d’un voyage Armenia Elite."
+      },
+      "bot": {
+        "greeting": "Bonjour. Je suis le concierge virtuel d’Armenia Elite, de service 24 h/24. Demandez les circuits privés, le transfert VIP de Zvartnots, les hôtels, les prix ou nos coordonnées.",
+        "thanks": "Avec plaisir. Dites-moi quel circuit, transfert, hôtel ou prix détailler — ou joignez un manager avec le bouton ci-dessous.",
+        "name": "Je suis le concierge virtuel d’Armenia Elite, de service 24 h/24. Je cite les circuits, transferts VIP, hôtels et prix publiés ici. Téléphone {phone}. E-mail {email}.",
+        "help": "Avec plaisir. Nous vous accueillons à Zvartnots, retenons l’hôtel et menons les circuits privés — vous n’achetez que le billet.\n• Circuits d’une journée dès {low}. La semaine signature (7 jours) dès {week} par personne.\n• Voitures VIP aéroport dès {car}.\n• Hôtels : {hotels}.\nTéléphone {phone}. E-mail {email}.\nNommez un circuit, une voiture ou un hôtel et je donnerai le prix.",
+        "toursIntro": "Voyages choisis, prix de départ par personne :",
+        "cheapLead": "Le circuit d’une journée le plus accessible publié :",
+        "priceNote": "Ce sont les tarifs de départ publiés sur ce site, en {code}.",
+        "range": "Les journées commencent à {low}. {weekTitle} (7 jours) commence à {week} par personne.",
+        "transferIntro": "Tarifs de Zvartnots (EVN) jusqu’à un hôtel d’Erevan.",
+        "hotelNote": "Le tarif de la nuit est confirmé avant l’atterrissage.",
+        "signatureStay": "{title} commence à {price} par personne et comprend des hôtels boutique cinq étoiles ainsi que l’accueil à l’aéroport.",
+        "childSeat": "Sièges enfants sur demande avec la Mercedes Classe V VIP.",
+        "contact": "Le bureau d’Erevan est joignable en permanence. Téléphone {phone}. E-mail {email}. WhatsApp et Telegram aussi, 24 h/24 — le bouton ci-dessous ouvre le chat avec un manager.",
+        "plannerAsk": "Une semaine sur mesure se calcule selon les nuits, le groupe et les intérêts, comme le calculateur de cette page. Écrivez par exemple « 5 nuits, 2 personnes, vin ».",
+        "plannerQuote": "{nights} nuits, {guests} voyageurs ({interests}) : environ {per} par personne, {total} au total. {includes}",
+        "fallback": "Au sujet de « {question} » : je ne invente pas ce que le site ne publie pas.\n{range}\nTéléphone {phone}. E-mail {email}.\nDemandez un circuit, un transfert VIP, un hôtel ou un prix précis."
+      }
+    },
+    "de": {
+      "brand": "Armenia Elite Tours & Concierge",
+      "brandShort": "Armenia Elite",
+      "brandTag": "Reisen und Concierge",
+      "language": "Sprache",
+      "currency": "Währung",
+      "whatsappFloat": {
+        "label": "WhatsApp",
+        "message": "Guten Tag, ich interessiere mich für Ihren VIP-Concierge und Ihre Touren in Armenien."
+      },
+      "dateHint": "TT.MM.JJJJ",
+      "search": {
+        "label": "Suche",
+        "placeholder": "Touren, Reiseziele, Hotels",
+        "empty": "Keine Treffer. Versuchen Sie einen Ort, ein Hotel oder eine Tour.",
+        "tours": "Touren",
+        "destinations": "Reiseziele",
+        "hotels": "Hotels",
+        "close": "Suche schließen",
+        "recent": "Letzte Suchen",
+        "clearHistory": "Verlauf löschen"
+      },
+      "nav": {
+        "tours": "Touren",
+        "vip": "VIP-Pakete",
+        "transfer": "Flughafentransfer",
+        "hotels": "Hotels",
+        "about": "Über Armenien",
+        "contact": "Kontakt",
+        "cta": "Reise planen",
+        "menu": "Menü",
+        "closeMenu": "Menü schließen"
+      },
+      "hero": {
+        "kicker": "VIP-Concierge, alles inklusive",
+        "title": "Entdecken Sie Armenien in Erster-Klasse-Komfort",
+        "subtitle": "Flughafentransfers • Ausgewählte Hotels • Private Touren",
+        "body": "Wir empfangen Sie am Gate, fahren Sie im Luxus und gestalten jede Stunde — Sie kaufen nur das Flugticket."
+      },
+      "booking": {
+        "dates": "Reisedaten",
+        "guests": "Gäste",
+        "type": "Tourart",
+        "pickup": "Abholung am Flughafen",
+        "pickupYes": "Ja — Empfang am EVN",
+        "pickupNo": "Nicht nötig",
+        "search": "Verfügbarkeit prüfen",
+        "private": "Privat",
+        "group": "Kleine Gruppe",
+        "vip": "VIP-Concierge"
+      },
+      "services": {
+        "kicker": "Warum wir",
+        "title": "Eine Agentur. Jedes Detail ist betreut.",
+        "subtitle": "Von der Fluggastbrücke bis zum letzten Sonnenuntergang über dem Ararat — ein Team, rund um die Uhr.",
+        "items": [
+          {
+            "title": "Abholung und VIP-Transfer",
+            "text": "Luxuswagen, Flugverfolgung und Namensschild in Swartnoz (EVN) — rund um die Uhr."
+          },
+          {
+            "title": "Hotelbuchung",
+            "text": "Boutique-Paläste, Fünf-Sterne-Adressen in Jerewan und Rückzugsorte in Dilidschan — bestätigt vor der Landung."
+          },
+          {
+            "title": "Private und Gruppenreisen",
+            "text": "Garni, Geghard, Tatew-Seilbahn, Sewan, Dilidschan, Wein- und Genussrouten — mit lizenzierten Guides."
+          },
+          {
+            "title": "Individuelle Planung",
+            "text": "Sagen Sie uns, wie Sie reisen. Wir entwerfen eine Woche um Geschichte, Natur, Wein oder Abenteuer."
+          }
+        ]
+      },
+      "tours": {
+        "kicker": "Ausgewählte Reisen",
+        "title": "Touren und VIP-Pakete",
+        "subtitle": "Transparente Startpreise. Transport, Mittagessen und Guide stehen auf jeder Karte.",
+        "book": "Jetzt buchen",
+        "from": "Ab",
+        "perPerson": "pro Person",
+        "included": "Inklusive",
+        "transport": "Transport",
+        "lunch": "Mittagessen",
+        "guide": "Guide",
+        "hotel": "Hotel",
+        "transfer": "Flughafentransfer",
+        "reviews": "Bewertungen"
+      },
+      "transfers": {
+        "kicker": "Swartnoz EVN",
+        "title": "Transfers nach Ihrer Uhr",
+        "subtitle": "Wir verfolgen den Flug, warten Verspätungen ab und bringen Sie in die Suite, nicht an den Bordstein.",
+        "seats": "Passagiere",
+        "from": "Ab"
+      },
+      "hotels": {
+        "kicker": "Aufenthalt",
+        "title": "Ausgewählte Hotels und Villen",
+        "subtitle": "Vorzugstarife an Armeniens bedachtesten Adressen — und eine private Villa, wenn die Stadt Ihnen allein gehören soll.",
+        "night": "Nacht",
+        "items": [
+          {
+            "name": "The Alexander, a Luxury Collection",
+            "place": "Jerewan · Platz der Republik",
+            "note": "Flaggschiff mit fünf Sternen, zu Fuß zur Oper."
+          },
+          {
+            "name": "Grand Hotel Yerevan",
+            "place": "Jerewan · Abowjan-Straße",
+            "note": "Kunstvolle Boutique mit Dachpool."
+          },
+          {
+            "name": "Tufenkian Old Dilijan",
+            "place": "Nationalpark Dilidschan",
+            "note": "Historische Zimmer in der bewaldeten Kurstadt."
+          }
+        ]
+      },
+      "about": {
+        "kicker": "Das Reiseziel",
+        "title": "Armenien, auf den Punkt",
+        "body": "Der erste christliche Staat, 6000 Jahre Wein und Klöster im Fels — in einem kompakten, außergewöhnlich gastfreundlichen Land. Wir öffnen Türen, die unabhängiges Reisen selten erreicht.",
+        "facts": [
+          {
+            "value": "6.000+",
+            "label": "Jahre Weinbau"
+          },
+          {
+            "value": "301",
+            "label": "Erster christlicher Staat"
+          },
+          {
+            "value": "4 Std.",
+            "label": "Jerewan nach Tatew"
+          },
+          {
+            "value": "24/7",
+            "label": "Concierge erreichbar"
+          }
+        ]
+      },
+      "planner": {
+        "kicker": "Reiserechner",
+        "title": "Bauen Sie Ihre Woche",
+        "subtitle": "Vier Fragen. Eine klare Schätzung. Dann meldet sich ein Concierge innerhalb weniger Stunden.",
+        "step": "Schritt",
+        "of": "von",
+        "duration": "Wie viele Nächte?",
+        "party": "Gruppengröße",
+        "interests": "Was ruft Sie?",
+        "estimate": "Ihre Schätzung",
+        "nights": "Nächte",
+        "guests": "Gäste",
+        "next": "Weiter",
+        "back": "Zurück",
+        "perPerson": "ca. pro Person",
+        "total": "ca. Gesamtaufenthalt",
+        "includes": "Enthält privaten Fahrer, Guide-Tage, Hotel der gehobenen Mitte, Frühstück und Flughafentransfers.",
+        "request": "Diese Route anfragen",
+        "name": "Vollständiger Name",
+        "email": "E-Mail",
+        "phone": "Telefon / WhatsApp",
+        "notes": "Wünsche, Feier, Mobilität…",
+        "send": "An den Concierge senden",
+        "sent": "Erhalten. Ein Gastgeber schreibt Ihnen bald.",
+        "historical": "Geschichte",
+        "nature": "Natur",
+        "wine": "Wein und Küche",
+        "adventure": "Abenteuer"
+      },
+      "contact": {
+        "kicker": "Immer erreichbar",
+        "title": "Sagen Sie uns, wann Sie landen",
+        "subtitle": "Daten und Nummer — wir kommen mit Hoteloption und Plan für den ersten Tag zurück.",
+        "name": "Name",
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "dates": "Ankunft — Abreise",
+        "message": "Wie soll sich Armenien anfühlen?",
+        "submit": "Rückruf anfragen",
+        "sent": "Danke. Wir rufen innerhalb weniger Stunden an.",
+        "call": "Jerewaner Desk anrufen",
+        "emailUs": "Concierge schreiben",
+        "hours": "WhatsApp und Telegram rund um die Uhr"
+      },
+      "footer": {
+        "blurb": "VIP-Concierge alles inklusive für ankommende Reisende. Sie fliegen. Wir empfangen.",
+        "rights": "Alle Rechte vorbehalten."
+      },
+      "modal": {
+        "title": "Diese Reise reservieren",
+        "guests": "Gäste",
+        "date": "Wunschdatum",
+        "notes": "Notizen",
+        "notesPlaceholder": "Feier, Mobilität, Zimmerwünsche…",
+        "submit": "Reservierung anfragen",
+        "close": "Schließen",
+        "sent": "In unserer Warteschlange. Wir bestätigen per WhatsApp."
+      },
+      "chat": {
+        "kicker": "Virtueller Concierge 24/7",
+        "status": "Online",
+        "launcher": "Concierge",
+        "welcome": "Willkommen. Ich bin Ihr virtueller Concierge, rund um die Uhr. Fragen Sie nach Touren, VIP-Transfers, Hotels, Preisen oder Kontakt.",
+        "placeholder": "Tour, Transfer, Hotel, Preis…",
+        "send": "Senden",
+        "thinking": "Der Concierge schreibt",
+        "human": "Mit einem Menschen sprechen / Manager per WhatsApp kontaktieren",
+        "handoff": "Gern. Ein diensthabender Manager ist rund um die Uhr da — wählen Sie WhatsApp oder Telegram.",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "close": "Concierge schließen",
+        "open": "Virtuellen Concierge 24/7 öffnen",
+        "suggestions": [
+          "Welche Touren bieten Sie an?",
+          "Preise für VIP-Flughafentransfer",
+          "Welche Hotels buchen Sie?",
+          "Preis der Signature Week"
+        ],
+        "draftWith": "Guten Tag, ich möchte mit einem Manager sprechen. Meine Frage: {question}",
+        "draftEmpty": "Guten Tag, ich möchte mit einem Manager über eine Armenia-Elite-Reise sprechen."
+      },
+      "bot": {
+        "greeting": "Guten Tag. Ich bin der virtuelle Concierge von Armenia Elite, rund um die Uhr im Dienst. Fragen Sie nach privaten Touren, dem VIP-Transfer ab Swartnoz, Hotels, Preisen oder Telefon und E-Mail.",
+        "thanks": "Gern. Sagen Sie, welche Tour, welchen Transfer, welches Hotel oder welchen Preis ich als Nächstes nennen soll — oder erreichen Sie einen Manager über die Schaltfläche.",
+        "name": "Ich bin der virtuelle Concierge von Armenia Elite, rund um die Uhr im Dienst. Ich nenne Touren, VIP-Transfers, Hotels und Preise von dieser Website. Telefon {phone}. E-Mail {email}.",
+        "help": "Gern. Wir empfangen Sie in Swartnoz, halten das Hotel und führen die privaten Touren — Sie kaufen nur das Ticket.\n• Tagestouren ab {low}. Die Signature Week (7 Tage) ab {week} pro Person.\n• VIP-Wagen ab Flughafen ab {car}.\n• Hotels: {hotels}.\nTelefon {phone}. E-Mail {email}.\nNennen Sie eine Tour, ein Auto oder ein Hotel, und ich nenne den Preis.",
+        "toursIntro": "Ausgewählte Reisen, Startpreis pro Person:",
+        "cheapLead": "Die günstigste veröffentlichte Tagestour:",
+        "priceNote": "Das sind die veröffentlichten Startpreise dieser Website, in {code}.",
+        "range": "Tagestouren beginnen bei {low}. {weekTitle} (7 Tage) beginnt bei {week} pro Person.",
+        "transferIntro": "Preise gelten von Swartnoz (EVN) zu einem Hotel in Jerewan.",
+        "hotelNote": "Der Nachtpreis wird vor der Landung bestätigt.",
+        "signatureStay": "{title} beginnt bei {price} pro Person und umfasst Boutique-Hotels mit fünf Sternen sowie den Empfang am Flughafen.",
+        "childSeat": "Kindersitze auf Wunsch im Mercedes V-Klasse VIP.",
+        "contact": "Der Jerewaner Desk ist rund um die Uhr erreichbar. Telefon {phone}. E-Mail {email}. WhatsApp und Telegram ebenfalls — die Schaltfläche öffnet den Chat mit einem Manager.",
+        "plannerAsk": "Eine individuelle Woche rechnet sich nach Nächten, Gästen und Interessen, wie der Rechner auf dieser Seite. Schreiben Sie zum Beispiel „5 Nächte, 2 Gäste, Wein“.",
+        "plannerQuote": "{nights} Nächte, {guests} Gäste ({interests}): etwa {per} pro Person, {total} gesamt. {includes}",
+        "fallback": "Zu „{question}“ erfinde ich nichts, was die Website nicht veröffentlicht.\n{range}\nTelefon {phone}. E-Mail {email}.\nFragen Sie nach einer bestimmten Tour, einem VIP-Transfer, einem Hotel oder einem Preis."
+      }
+    },
+    "it": {
+      "brand": "Armenia Elite Tours & Concierge",
+      "brandShort": "Armenia Elite",
+      "brandTag": "Tour e concierge",
+      "language": "Lingua",
+      "currency": "Valuta",
+      "whatsappFloat": {
+        "label": "WhatsApp",
+        "message": "Buongiorno, sono interessato ai vostri servizi di concierge VIP e ai tour in Armenia."
+      },
+      "dateHint": "GG.MM.AAAA",
+      "search": {
+        "label": "Cerca",
+        "placeholder": "Tour, destinazioni, hotel",
+        "empty": "Nessun risultato. Provate un luogo, un hotel o un tour.",
+        "tours": "Tour",
+        "destinations": "Destinazioni",
+        "hotels": "Hotel",
+        "close": "Chiudi ricerca",
+        "recent": "Ricerche recenti",
+        "clearHistory": "Cancella cronologia"
+      },
+      "nav": {
+        "tours": "Tour",
+        "vip": "Pacchetti VIP",
+        "transfer": "Transfer aeroporto",
+        "hotels": "Hotel",
+        "about": "Sull’Armenia",
+        "contact": "Contatti",
+        "cta": "Pianifica il viaggio",
+        "menu": "Menu",
+        "closeMenu": "Chiudi menu"
+      },
+      "hero": {
+        "kicker": "Concierge VIP tutto incluso",
+        "title": "Scopri l’Armenia nel comfort di prima classe",
+        "subtitle": "Transfer aeroporto • Hotel selezionati • Tour privati",
+        "body": "Vi accogliamo al gate, vi spostiamo nel lusso e curiamo ogni ora — voi comprate solo il biglietto aereo."
+      },
+      "booking": {
+        "dates": "Date di viaggio",
+        "guests": "Ospiti",
+        "type": "Tipo di tour",
+        "pickup": "Ritiro in aeroporto",
+        "pickupYes": "Sì — accoglienza a EVN",
+        "pickupNo": "Non serve",
+        "search": "Verifica disponibilità",
+        "private": "Privato",
+        "group": "Piccolo gruppo",
+        "vip": "Concierge VIP"
+      },
+      "services": {
+        "kicker": "Perché noi",
+        "title": "Un’unica agenzia. Ogni dettaglio è seguito.",
+        "subtitle": "Dal finger all’ultimo tramonto sull’Ararat — un solo team, 24 ore su 24.",
+        "items": [
+          {
+            "title": "Ritiro e transfer VIP",
+            "text": "Auto di lusso, monitoraggio del volo e cartello con il vostro nome a Zvartnots (EVN) — 24 ore su 24."
+          },
+          {
+            "title": "Prenotazione hotel",
+            "text": "Palazzi boutique, indirizzi a cinque stelle a Yerevan e ritiri a Dilijan — confermati prima dell’atterraggio."
+          },
+          {
+            "title": "Tour privati e di gruppo",
+            "text": "Garni, Geghard, funivia di Tatev, Sevan, Dilijan, vino e gastro — con guide abilitate."
+          },
+          {
+            "title": "Itinerario su misura",
+            "text": "Diteci come viaggiate. Disegniamo una settimana intorno a storia, natura, vino o avventura."
+          }
+        ]
+      },
+      "tours": {
+        "kicker": "Viaggi scelti",
+        "title": "Tour e pacchetti VIP",
+        "subtitle": "Prezzi di partenza trasparenti. Trasporto, pranzo e guida sono su ogni scheda.",
+        "book": "Prenota",
+        "from": "Da",
+        "perPerson": "a persona",
+        "included": "Incluso",
+        "transport": "Trasporto",
+        "lunch": "Pranzo",
+        "guide": "Guida",
+        "hotel": "Hotel",
+        "transfer": "Transfer aeroporto",
+        "reviews": "recensioni"
+      },
+      "transfers": {
+        "kicker": "Zvartnots EVN",
+        "title": "Transfer secondo il vostro orario",
+        "subtitle": "Seguiamo il volo, attendiamo i ritardi e vi portiamo in suite, non al marciapiede.",
+        "seats": "passeggeri",
+        "from": "Da"
+      },
+      "hotels": {
+        "kicker": "Soggiorno",
+        "title": "Hotel e ville scelti a mano",
+        "subtitle": "Tariffe preferenziali negli indirizzi più curati d’Armenia, e una villa privata se la città deve essere solo vostra.",
+        "night": "notte",
+        "items": [
+          {
+            "name": "The Alexander, a Luxury Collection",
+            "place": "Yerevan · Piazza della Repubblica",
+            "note": "Cinque stelle di punta, a pochi passi dall’Opera."
+          },
+          {
+            "name": "Grand Hotel Yerevan",
+            "place": "Yerevan · via Abovyan",
+            "note": "Boutique d’arte con piscina sul tetto."
+          },
+          {
+            "name": "Tufenkian Old Dilijan",
+            "place": "Parco nazionale di Dilijan",
+            "note": "Camere storiche nella città termale tra i boschi."
+          }
+        ]
+      },
+      "about": {
+        "kicker": "La destinazione",
+        "title": "L’Armenia, in essenza",
+        "body": "La prima nazione cristiana, seimila anni di vino e monasteri scavati nella roccia — in un paese compatto e straordinariamente ospitale. Apriamo porte che il viaggio indipendente raramente raggiunge.",
+        "facts": [
+          {
+            "value": "6.000+",
+            "label": "Anni di vino"
+          },
+          {
+            "value": "301",
+            "label": "Primo Stato cristiano"
+          },
+          {
+            "value": "4 ore",
+            "label": "Yerevan — Tatev"
+          },
+          {
+            "value": "24/7",
+            "label": "Concierge reperibile"
+          }
+        ]
+      },
+      "planner": {
+        "kicker": "Calcolatore di viaggio",
+        "title": "Costruite la vostra settimana",
+        "subtitle": "Quattro domande. Una stima chiara. Poi un concierge risponde entro poche ore.",
+        "step": "Passo",
+        "of": "di",
+        "duration": "Quante notti?",
+        "party": "Dimensione del gruppo",
+        "interests": "Che cosa vi chiama?",
+        "estimate": "La vostra stima",
+        "nights": "notti",
+        "guests": "ospiti",
+        "next": "Continua",
+        "back": "Indietro",
+        "perPerson": "stima a persona",
+        "total": "stima soggiorno",
+        "includes": "Include autista privato, giorni di guida, hotel di medio lusso, colazione e transfer aeroporto.",
+        "request": "Richiedi questo itinerario",
+        "name": "Nome e cognome",
+        "email": "E-mail",
+        "phone": "Telefono / WhatsApp",
+        "notes": "Preferenze, festa, mobilità…",
+        "send": "Invia al concierge",
+        "sent": "Ricevuto. Un host vi scriverà a breve.",
+        "historical": "Storia",
+        "nature": "Natura",
+        "wine": "Vino e cucina",
+        "adventure": "Avventura"
+      },
+      "contact": {
+        "kicker": "Sempre raggiungibili",
+        "title": "Diteci quando atterrate",
+        "subtitle": "Date e numero — torniamo con un’opzione hotel e il piano del primo giorno.",
+        "name": "Nome",
+        "email": "E-mail",
+        "phone": "Telefono",
+        "dates": "Arrivo — partenza",
+        "message": "Come deve sentirsi l’Armenia?",
+        "submit": "Richiedi una chiamata",
+        "sent": "Grazie. Vi chiamiamo entro poche ore.",
+        "call": "Chiama la scrivania di Yerevan",
+        "emailUs": "Scrivi al concierge",
+        "hours": "WhatsApp e Telegram 24 ore su 24"
+      },
+      "footer": {
+        "blurb": "Concierge VIP tutto incluso per chi arriva. Voi volate. Noi ospitiamo.",
+        "rights": "Tutti i diritti riservati."
+      },
+      "modal": {
+        "title": "Prenota questo viaggio",
+        "guests": "Ospiti",
+        "date": "Data preferita",
+        "notes": "Note",
+        "notesPlaceholder": "Festa, mobilità, desideri sulla camera…",
+        "submit": "Richiedi la prenotazione",
+        "close": "Chiudi",
+        "sent": "In coda. Confermiamo su WhatsApp."
+      },
+      "chat": {
+        "kicker": "Concierge virtuale 24 ore su 24",
+        "status": "Online",
+        "launcher": "Concierge",
+        "welcome": "Benvenuti. Sono il vostro concierge virtuale, 24 ore su 24. Chiedete di tour, transfer VIP, hotel, prezzi o contatti.",
+        "placeholder": "Tour, transfer, hotel, prezzo…",
+        "send": "Invia",
+        "thinking": "Il concierge sta scrivendo",
+        "human": "Parla con una persona / Contatta il manager su WhatsApp",
+        "handoff": "Certo. Un manager di turno è disponibile sempre — scegliete WhatsApp o Telegram.",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "close": "Chiudi il concierge",
+        "open": "Apri il concierge virtuale 24 ore su 24",
+        "suggestions": [
+          "Quali tour offrite?",
+          "Prezzi del transfer VIP",
+          "Quali hotel prenotate?",
+          "Prezzo della settimana signature"
+        ],
+        "draftWith": "Buongiorno, vorrei parlare con un manager. La mia domanda: {question}",
+        "draftEmpty": "Buongiorno, vorrei parlare con un manager di un viaggio Armenia Elite."
+      },
+      "bot": {
+        "greeting": "Buongiorno. Sono il concierge virtuale di Armenia Elite, in servizio 24 ore su 24. Chiedete dei tour privati, del transfer VIP da Zvartnots, degli hotel, dei prezzi o di telefono ed e-mail.",
+        "thanks": "Con piacere. Ditemi quale tour, transfer, hotel o prezzo approfondire — oppure raggiungete un manager con il pulsante sotto.",
+        "name": "Sono il concierge virtuale di Armenia Elite, in servizio 24 ore su 24. Cito tour, transfer VIP, hotel e prezzi pubblicati su questo sito. Telefono {phone}. E-mail {email}.",
+        "help": "Con piacere. Vi accogliamo a Zvartnots, teniamo l’hotel e guidiamo i tour privati — voi comprate solo il biglietto.\n• Tour di un giorno da {low}. La settimana signature (7 giorni) da {week} a persona.\n• Auto VIP dall’aeroporto da {car}.\n• Hotel: {hotels}.\nTelefono {phone}. E-mail {email}.\nNominate un tour, un’auto o un hotel e vi dirò il prezzo.",
+        "toursIntro": "Viaggi scelti, prezzo di partenza a persona:",
+        "cheapLead": "Il tour di un giorno pubblicato più accessibile:",
+        "priceNote": "Queste sono le tariffe di partenza pubblicate su questo sito, in {code}.",
+        "range": "I tour di un giorno partono da {low}. {weekTitle} (7 giorni) parte da {week} a persona.",
+        "transferIntro": "Le tariffe sono da Zvartnots (EVN) a un hotel di Yerevan.",
+        "hotelNote": "La tariffa a notte si conferma prima dell’atterraggio.",
+        "signatureStay": "{title} parte da {price} a persona e include soggiorni boutique a cinque stelle e l’accoglienza in aeroporto.",
+        "childSeat": "Seggiolini su richiesta con la Mercedes Classe V VIP.",
+        "contact": "La scrivania di Yerevan è reperibile sempre. Telefono {phone}. E-mail {email}. Anche WhatsApp e Telegram, 24 ore su 24 — il pulsante apre la chat con un manager.",
+        "plannerAsk": "Una settimana su misura si calcola per notti, ospiti e interessi, come il calcolatore di questa pagina. Scrivete ad esempio «5 notti, 2 ospiti, vino».",
+        "plannerQuote": "{nights} notti, {guests} ospiti ({interests}): circa {per} a persona, {total} in totale. {includes}",
+        "fallback": "Su «{question}» non invento ciò che il sito non pubblica.\n{range}\nTelefono {phone}. E-mail {email}.\nChiedete un tour, un transfer VIP, un hotel o un prezzo precisi."
+      }
+    },
+    "es": {
+      "brand": "Armenia Elite Tours & Concierge",
+      "brandShort": "Armenia Elite",
+      "brandTag": "Tours y conserjería",
+      "language": "Idioma",
+      "currency": "Moneda",
+      "whatsappFloat": {
+        "label": "WhatsApp",
+        "message": "Hola, me interesan sus servicios de conserjería VIP y tours en Armenia."
+      },
+      "dateHint": "DD.MM.AAAA",
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Tours, destinos, hoteles",
+        "empty": "Sin resultados. Pruebe un lugar, un hotel o un tour.",
+        "tours": "Tours",
+        "destinations": "Destinos",
+        "hotels": "Hoteles",
+        "close": "Cerrar búsqueda",
+        "recent": "Búsquedas recientes",
+        "clearHistory": "Borrar historial"
+      },
+      "nav": {
+        "tours": "Tours",
+        "vip": "Paquetes VIP",
+        "transfer": "Traslado al aeropuerto",
+        "hotels": "Hoteles",
+        "about": "Sobre Armenia",
+        "contact": "Contacto",
+        "cta": "Planificar el viaje",
+        "menu": "Menú",
+        "closeMenu": "Cerrar menú"
+      },
+      "hero": {
+        "kicker": "Conserjería VIP todo incluido",
+        "title": "Descubra Armenia con el confort de primera clase",
+        "subtitle": "Traslados al aeropuerto • Hoteles elegidos • Tours privados",
+        "body": "Le recibimos en la puerta, le movemos con lujo y cuidamos cada hora — usted solo compra el billete de avión."
+      },
+      "booking": {
+        "dates": "Fechas de viaje",
+        "guests": "Huéspedes",
+        "type": "Tipo de tour",
+        "pickup": "Recogida en el aeropuerto",
+        "pickupYes": "Sí — recibimiento en EVN",
+        "pickupNo": "No hace falta",
+        "search": "Consultar disponibilidad",
+        "private": "Privado",
+        "group": "Grupo pequeño",
+        "vip": "Conserjería VIP"
+      },
+      "services": {
+        "kicker": "Por qué nosotros",
+        "title": "Una agencia. Cada detalle está cubierto.",
+        "subtitle": "Del finger al último atardecer sobre el Ararat — un solo equipo, 24/7.",
+        "items": [
+          {
+            "title": "Recogida y traslado VIP",
+            "text": "Coches de lujo, seguimiento del vuelo y cartel con su nombre en Zvartnots (EVN) — 24/7."
+          },
+          {
+            "title": "Reserva de hoteles",
+            "text": "Palacios boutique, direcciones de cinco estrellas en Ereván y retiros en Diliján — confirmados antes de aterrizar."
+          },
+          {
+            "title": "Tours privados y en grupo",
+            "text": "Garni, Geghard, teleférico de Tatev, Sevan, Diliján, vino y gastro — con guías con licencia."
+          },
+          {
+            "title": "Itinerario a medida",
+            "text": "Cuéntenos cómo viaja. Diseñamos una semana en torno a la historia, la naturaleza, el vino o la aventura."
+          }
+        ]
+      },
+      "tours": {
+        "kicker": "Viajes elegidos",
+        "title": "Tours y paquetes VIP",
+        "subtitle": "Precios de salida transparentes. Transporte, almuerzo y guía figuran en cada ficha.",
+        "book": "Reservar",
+        "from": "Desde",
+        "perPerson": "por persona",
+        "included": "Incluido",
+        "transport": "Transporte",
+        "lunch": "Almuerzo",
+        "guide": "Guía",
+        "hotel": "Hotel",
+        "transfer": "Traslado al aeropuerto",
+        "reviews": "reseñas"
+      },
+      "transfers": {
+        "kicker": "Zvartnots EVN",
+        "title": "Traslados a su hora",
+        "subtitle": "Seguimos su vuelo, esperamos los retrasos y le llevamos a la suite, no al bordillo.",
+        "seats": "pasajeros",
+        "from": "Desde"
+      },
+      "hotels": {
+        "kicker": "Estancia",
+        "title": "Hoteles y villas elegidos a mano",
+        "subtitle": "Tarifas preferentes en las direcciones más cuidadas de Armenia, y una villa privada si la ciudad debe ser solo suya.",
+        "night": "noche",
+        "items": [
+          {
+            "name": "The Alexander, a Luxury Collection",
+            "place": "Ereván · Plaza de la República",
+            "note": "Cinco estrellas insignia, a un paso de la Ópera."
+          },
+          {
+            "name": "Grand Hotel Yerevan",
+            "place": "Ereván · calle Abovyan",
+            "note": "Boutique con arte y piscina en la azotea."
+          },
+          {
+            "name": "Tufenkian Old Dilijan",
+            "place": "Parque nacional de Diliján",
+            "note": "Habitaciones históricas en el balneario entre bosques."
+          }
+        ]
+      },
+      "about": {
+        "kicker": "El destino",
+        "title": "Armenia, en esencia",
+        "body": "La primera nación cristiana, seis mil años de vino y monasterios tallados en la roca — en un país compacto y extraordinariamente hospitalario. Abrimos puertas a las que el viaje independiente rara vez llega.",
+        "facts": [
+          {
+            "value": "6.000+",
+            "label": "Años de vino"
+          },
+          {
+            "value": "301",
+            "label": "Primer Estado cristiano"
+          },
+          {
+            "value": "4 h",
+            "label": "Ereván — Tatev"
+          },
+          {
+            "value": "24/7",
+            "label": "Conserje disponible"
+          }
+        ]
+      },
+      "planner": {
+        "kicker": "Calculadora del viaje",
+        "title": "Arme su semana",
+        "subtitle": "Cuatro preguntas. Una estimación clara. Luego un conserje responde en unas horas.",
+        "step": "Paso",
+        "of": "de",
+        "duration": "¿Cuántas noches?",
+        "party": "Tamaño del grupo",
+        "interests": "¿Qué le llama?",
+        "estimate": "Su estimación",
+        "nights": "noches",
+        "guests": "huéspedes",
+        "next": "Continuar",
+        "back": "Atrás",
+        "perPerson": "est. por persona",
+        "total": "est. estancia total",
+        "includes": "Incluye chófer privado, días de guía, hotel de lujo medio, desayuno y traslados al aeropuerto.",
+        "request": "Solicitar este itinerario",
+        "name": "Nombre completo",
+        "email": "Correo",
+        "phone": "Teléfono / WhatsApp",
+        "notes": "Preferencias, celebración, movilidad…",
+        "send": "Enviar al conserje",
+        "sent": "Recibido. Un anfitrión le escribirá pronto.",
+        "historical": "Historia",
+        "nature": "Naturaleza",
+        "wine": "Vino y mesa",
+        "adventure": "Aventura"
+      },
+      "contact": {
+        "kicker": "Siempre localizables",
+        "title": "Díganos cuándo aterriza",
+        "subtitle": "Fechas y número — volvemos con una opción de hotel y el plan del primer día.",
+        "name": "Nombre",
+        "email": "Correo",
+        "phone": "Teléfono",
+        "dates": "Llegada — salida",
+        "message": "¿Cómo debe sentirse Armenia?",
+        "submit": "Pedir una llamada",
+        "sent": "Gracias. Llamaremos en unas horas.",
+        "call": "Llamar al mostrador de Ereván",
+        "emailUs": "Escribir al conserje",
+        "hours": "WhatsApp y Telegram 24/7"
+      },
+      "footer": {
+        "blurb": "Conserjería VIP todo incluido para quienes llegan. Usted vuela. Nosotros recibimos.",
+        "rights": "Todos los derechos reservados."
+      },
+      "modal": {
+        "title": "Reservar este viaje",
+        "guests": "Huéspedes",
+        "date": "Fecha preferida",
+        "notes": "Notas",
+        "notesPlaceholder": "Celebración, movilidad, deseos de habitación…",
+        "submit": "Solicitar reserva",
+        "close": "Cerrar",
+        "sent": "En nuestra cola. Confirmamos por WhatsApp."
+      },
+      "chat": {
+        "kicker": "Conserje virtual 24/7",
+        "status": "En línea",
+        "launcher": "Conserje",
+        "welcome": "Bienvenido. Soy su conserje virtual, 24/7. Pregunte por tours, traslados VIP, hoteles, precios o contacto.",
+        "placeholder": "Tour, traslado, hotel, precio…",
+        "send": "Enviar",
+        "thinking": "El conserje está escribiendo",
+        "human": "Hablar con una persona / Contactar al manager por WhatsApp",
+        "handoff": "Por supuesto. Un manager de guardia está disponible siempre — elija WhatsApp o Telegram.",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "close": "Cerrar el conserje",
+        "open": "Abrir el conserje virtual 24/7",
+        "suggestions": [
+          "¿Qué tours ofrecen?",
+          "Precios del traslado VIP",
+          "¿Qué hoteles reservan?",
+          "Precio de la semana insignia"
+        ],
+        "draftWith": "Hola, quiero hablar con un manager. Mi pregunta: {question}",
+        "draftEmpty": "Hola, quiero hablar con un manager sobre un viaje con Armenia Elite."
+      },
+      "bot": {
+        "greeting": "Hola. Soy el conserje virtual de Armenia Elite, de guardia 24/7. Pregunte por tours privados, el traslado VIP desde Zvartnots, hoteles, precios o nuestro teléfono y correo.",
+        "thanks": "Con gusto. Dígame qué tour, traslado, hotel o precio detallar — o hable con un manager con el botón de abajo.",
+        "name": "Soy el conserje virtual de Armenia Elite, de guardia 24/7. Cito los tours, traslados VIP, hoteles y precios publicados en este sitio. Teléfono {phone}. Correo {email}.",
+        "help": "Con gusto. Le recibimos en Zvartnots, retenemos el hotel y guiamos los tours privados — usted solo compra el billete.\n• Tours de un día desde {low}. La semana insignia (7 días) desde {week} por persona.\n• Coches VIP de aeropuerto desde {car}.\n• Hoteles: {hotels}.\nTeléfono {phone}. Correo {email}.\nNombre un tour, un coche o un hotel y le diré el precio.",
+        "toursIntro": "Viajes elegidos, precio de salida por persona:",
+        "cheapLead": "El tour de un día publicado más accesible:",
+        "priceNote": "Estas son las tarifas de salida publicadas en este sitio, en {code}.",
+        "range": "Los tours de un día empiezan en {low}. {weekTitle} (7 días) empieza en {week} por persona.",
+        "transferIntro": "Las tarifas son de Zvartnots (EVN) a un hotel de Ereván.",
+        "hotelNote": "La tarifa por noche se confirma antes de aterrizar.",
+        "signatureStay": "{title} empieza en {price} por persona e incluye hoteles boutique de cinco estrellas y el recibimiento en el aeropuerto.",
+        "childSeat": "Sillas infantiles bajo petición con el Mercedes Clase V VIP.",
+        "contact": "El mostrador de Ereván está de guardia todo el día. Teléfono {phone}. Correo {email}. WhatsApp y Telegram también, 24/7 — el botón abre el chat con un manager.",
+        "plannerAsk": "Una semana a medida se calcula por noches, huéspedes e intereses, igual que la calculadora de esta página. Escriba, por ejemplo, «5 noches, 2 huéspedes, vino».",
+        "plannerQuote": "{nights} noches, {guests} huéspedes ({interests}): unos {per} por persona, {total} en total. {includes}",
+        "fallback": "Sobre «{question}»: no invento lo que el sitio no publica.\n{range}\nTeléfono {phone}. Correo {email}.\nPregunte por un tour, un traslado VIP, un hotel o un precio concretos."
+      }
+    }
+  },
+  "tours": [
+    {
+      "id": "garni-geghard",
+      "slug": "garni-geghard-private",
+      "durationDays": 1,
+      "durationLabel": {
+        "hy": "Ամբողջ օր",
+        "en": "Full Day",
+        "ru": "Полный день",
+        "zh": "全天",
+        "fr": "Journée entière",
+        "de": "Ganzer Tag",
+        "it": "Giornata intera",
+        "es": "Día completo"
+      },
+      "title": {
+        "hy": "Գառնի տաճար և Գեղարդի վանք",
+        "en": "Garni Temple & Geghard Monastery",
+        "ru": "Храм Гарни и монастырь Гегард",
+        "zh": "加尼神庙与格加尔德修道院",
+        "fr": "Temple de Garni et monastère de Geghard",
+        "de": "Tempel von Garni und Kloster Geghard",
+        "it": "Tempio di Garni e monastero di Geghard",
+        "es": "Templo de Garni y monasterio de Geghard"
+      },
+      "description": {
+        "hy": "Անձնական վարորդ, լիցենզավորված ուղեցույց և գինու համտես Ազատի կիրճում։",
+        "en": "Private chauffeur, licensed guide, and a wine tasting in the Azat Gorge — the classic first-day masterpiece.",
+        "ru": "Личный водитель, лицензированный гид и дегустация вина в ущелье Азат.",
+        "zh": "私人司机、持证导游，以及阿扎特峡谷品酒——经典的第一日行程。",
+        "fr": "Chauffeur privé, guide licencié et dégustation dans les gorges de l’Azat.",
+        "de": "Privater Fahrer, lizenzierter Guide und Weinprobe in der Azat-Schlucht.",
+        "it": "Autista privato, guida abilitata e degustazione nella gola dell’Azat.",
+        "es": "Chófer privado, guía licenciado y cata de vino en la garganta del Azat."
+      },
+      "image": "/images/hero-1.jpg",
+      "priceUsd": 189,
+      "rating": 4.9,
+      "reviews": 214,
+      "type": "private",
+      "included": [
+        "transport",
+        "lunch",
+        "guide"
+      ],
+      "highlights": [
+        {
+          "hy": "Գառնիի հեթանոսական տաճար",
+          "en": "Pagan Temple of Garni",
+          "ru": "Языческий храм Гарни",
+          "zh": "加尼异教神庙",
+          "fr": "Temple païen de Garni",
+          "de": "Heidnischer Tempel von Garni",
+          "it": "Tempio pagano di Garni",
+          "es": "Templo pagano de Garni"
+        },
+        {
+          "hy": "ՅՈՒՆԵՍԿՕ Գեղարդ",
+          "en": "UNESCO Geghard",
+          "ru": "ЮНЕСКО Гегард",
+          "zh": "联合国教科文组织格加尔德",
+          "fr": "Geghard, UNESCO",
+          "de": "UNESCO Geghard",
+          "it": "Geghard UNESCO",
+          "es": "Geghard, UNESCO"
+        },
+        {
+          "hy": "Լավաշի թխում և ճաշ",
+          "en": "Lavash baking lunch",
+          "ru": "Выпечка лаваша и обед",
+          "zh": "烤拉瓦什与午餐",
+          "fr": "Déjeuner et cuisson du lavash",
+          "de": "Lawasch-Backen und Mittagessen",
+          "it": "Pranzo e cottura del lavash",
+          "es": "Almuerzo y horneado de lavash"
+        }
+      ],
+      "gallery": [
+        "/images/hero-1.jpg"
+      ]
+    },
+    {
+      "id": "tatev-cable",
+      "slug": "tatev-wings-of-tatev",
+      "durationDays": 1,
+      "durationLabel": {
+        "hy": "1 օր",
+        "en": "1 Day",
+        "ru": "1 день",
+        "zh": "1 天",
+        "fr": "1 jour",
+        "de": "1 Tag",
+        "it": "1 giorno",
+        "es": "1 día"
+      },
+      "title": {
+        "hy": "Տաթևի վանք և «Տաթևի թևեր»",
+        "en": "Tatev Monastery & Wings of Tatev",
+        "ru": "Монастырь Татев и «Крылья Татева»",
+        "zh": "塔泰夫修道院与塔泰夫之翼",
+        "fr": "Monastère de Tatev et Ailes de Tatev",
+        "de": "Kloster Tatew und Wings of Tatev",
+        "it": "Monastero di Tatev e Ali di Tatev",
+        "es": "Monasterio de Tatev y Alas de Tatev"
+      },
+      "description": {
+        "hy": "Աշխարհի ամենաերկար ճոպանուղին, ժայռի վրա կանգնած վանք և Սյունիքի լույսը։",
+        "en": "The world’s longest reversible cable car, clifftop monastery, and Syunik’s mountain light — in a luxury SUV.",
+        "ru": "Самая длинная реверсивная канатная дорога мира и монастырь на обрыве.",
+        "zh": "世界最长可逆索道、悬崖修道院，以及休尼克的山光——豪华 SUV 出行。",
+        "fr": "Le plus long téléphérique réversible au monde, monastère sur falaise, en SUV de luxe.",
+        "de": "Die längste reversible Seilbahn der Welt und das Kloster auf der Klippe, im Luxus-SUV.",
+        "it": "La funivia reversibile più lunga al mondo e il monastero sulla rupe, in SUV di lusso.",
+        "es": "El teleférico reversible más largo del mundo y el monasterio en el acantilado, en SUV de lujo."
+      },
+      "image": "/images/hero-2.jpg",
+      "priceUsd": 320,
+      "rating": 5,
+      "reviews": 168,
+      "type": "private",
+      "included": [
+        "transport",
+        "lunch",
+        "guide"
+      ],
+      "highlights": [
+        {
+          "hy": "Տաթևի թևեր տոմսեր",
+          "en": "Wings of Tatev tickets",
+          "ru": "Билеты «Крылья Татева»",
+          "zh": "塔泰夫之翼门票",
+          "fr": "Billets Ailes de Tatev",
+          "de": "Tickets Wings of Tatev",
+          "it": "Biglietti Ali di Tatev",
+          "es": "Entradas Alas de Tatev"
+        },
+        {
+          "hy": "Հալիձոր գյուղ",
+          "en": "Halidzor village stop",
+          "ru": "Остановка в Алидзоре",
+          "zh": "哈利佐尔村停留",
+          "fr": "Arrêt au village de Halidzor",
+          "de": "Halt in Halidzor",
+          "it": "Sosta a Halidzor",
+          "es": "Parada en Halidzor"
+        },
+        {
+          "hy": "Որոտանի կիրճ",
+          "en": "Vorotan canyon views",
+          "ru": "Каньон Воротан",
+          "zh": "沃罗坦峡谷景色",
+          "fr": "Vues sur le canyon de Vorotan",
+          "de": "Blick in die Worotan-Schlucht",
+          "it": "Viste sul canyon Vorotan",
+          "es": "Vistas del cañón de Vorotán"
+        }
+      ],
+      "gallery": [
+        "/images/hero-2.jpg"
+      ]
+    },
+    {
+      "id": "sevan-dilijan",
+      "slug": "sevan-dilijan-escape",
+      "durationDays": 1,
+      "durationLabel": {
+        "hy": "1 օր",
+        "en": "1 Day",
+        "ru": "1 день",
+        "zh": "1 天",
+        "fr": "1 jour",
+        "de": "1 Tag",
+        "it": "1 giorno",
+        "es": "1 día"
+      },
+      "title": {
+        "hy": "Սևանա լիճ և Դիլիջան",
+        "en": "Lake Sevan & Dilijan Alpine Day",
+        "ru": "Озеро Севан и Дилижан",
+        "zh": "塞凡湖与迪利然高山一日",
+        "fr": "Lac Sevan et journée alpine à Dilijan",
+        "de": "Sewansee und alpiner Tag in Dilidschan",
+        "it": "Lago Sevan e giornata alpina a Dilijan",
+        "es": "Lago Sevan y día alpino en Diliján"
+      },
+      "description": {
+        "hy": "Թերակղզու վանքեր, լճափնյա սեղան և Դիլիջանի անտառները։",
+        "en": "Peninsula monasteries, a private lakeside table, and forested Dilijan — Armenia’s alpine spa town.",
+        "ru": "Монастыри на полуострове, стол у озера и лесной Дилижан.",
+        "zh": "半岛修道院、湖畔专属餐桌，以及森林温泉小镇迪利然。",
+        "fr": "Monastères de la péninsule, table au bord du lac et Dilijan forestier.",
+        "de": "Klöster auf der Halbinsel, Tisch am See und bewaldetes Dilidschan.",
+        "it": "Monasteri sulla penisola, tavolo sul lago e Dilijan tra i boschi.",
+        "es": "Monasterios de la península, mesa junto al lago y Diliján entre bosques."
+      },
+      "image": "/images/hero-3.jpg",
+      "priceUsd": 245,
+      "rating": 4.8,
+      "reviews": 191,
+      "type": "group",
+      "included": [
+        "transport",
+        "lunch",
+        "guide"
+      ],
+      "highlights": [
+        {
+          "hy": "Սևանավանք",
+          "en": "Sevanavank peninsula",
+          "ru": "Севанаванк",
+          "zh": "塞凡纳旺克半岛",
+          "fr": "Péninsule de Sevanavank",
+          "de": "Halbinsel Sewanawank",
+          "it": "Penisola di Sevanavank",
+          "es": "Península de Sevanavank"
+        },
+        {
+          "hy": "Գոշավանք",
+          "en": "Goshavank forest walk",
+          "ru": "Гошаванк",
+          "zh": "戈沙旺克林间漫步",
+          "fr": "Promenade à Goshavank",
+          "de": "Waldweg Goschawank",
+          "it": "Passeggiata a Goshavank",
+          "es": "Paseo por Goshavank"
+        },
+        {
+          "hy": "Հին Դիլիջան",
+          "en": "Old Dilijan quarter",
+          "ru": "Старый Дилижан",
+          "zh": "老迪利然街区",
+          "fr": "Vieux Dilijan",
+          "de": "Alt-Dilidschan",
+          "it": "Vecchio Dilijan",
+          "es": "Casco antiguo de Diliján"
+        }
+      ],
+      "gallery": [
+        "/images/hero-3.jpg"
+      ]
+    },
+    {
+      "id": "wine-gastro",
+      "slug": "areni-gastro-wine",
+      "durationDays": 1,
+      "durationLabel": {
+        "hy": "Գուրման օր",
+        "en": "Gourmet Day",
+        "ru": "Гастрономический день",
+        "zh": "美食日",
+        "fr": "Journée gourmet",
+        "de": "Gourmet-Tag",
+        "it": "Giornata gourmet",
+        "es": "Día gourmet"
+      },
+      "title": {
+        "hy": "Վայոց ձորի գինի և քարանձավ",
+        "en": "Vayots Dzor Wine & Cave Tour",
+        "ru": "Вино Вайоц Дзора и пещера",
+        "zh": "瓦约茨佐尔葡萄酒与洞穴之旅",
+        "fr": "Vin et grotte du Vayots Dzor",
+        "de": "Wein und Höhle in Wajoz Dsor",
+        "it": "Vino e grotta del Vayots Dzor",
+        "es": "Vino y cueva de Vayots Dzor"
+      },
+      "description": {
+        "hy": "Արենի-1 քարանձավ, բուտիկ մառաններ և շեֆի սեղան այգում։",
+        "en": "Areni-1 cave (world’s oldest winery), boutique cellar tastings, and a chef’s table in a vineyard.",
+        "ru": "Пещера Арени-1, дегустации в бутик-погребах и стол шефа.",
+        "zh": "阿雷尼-1洞穴（世界最古老酒庄）、精品酒窖品鉴，以及葡萄园主厨餐桌。",
+        "fr": "Grotte Areni-1, dégustations en caves boutique et table du chef dans les vignes.",
+        "de": "Höhle Areni-1, Verkostung in Boutique-Kellern und Chef’s Table im Weinberg.",
+        "it": "Grotta Areni-1, degustazioni in cantine boutique e tavolo dello chef in vigna.",
+        "es": "Cueva Areni-1, catas en bodegas boutique y mesa del chef en el viñedo."
+      },
+      "image": "/images/wine.jpg",
+      "priceUsd": 275,
+      "rating": 4.9,
+      "reviews": 142,
+      "type": "private",
+      "included": [
+        "transport",
+        "lunch",
+        "guide"
+      ],
+      "highlights": [
+        {
+          "hy": "Արենի-1",
+          "en": "Areni-1 cave",
+          "ru": "Пещера Арени-1",
+          "zh": "阿雷尼-1洞穴",
+          "fr": "Grotte Areni-1",
+          "de": "Höhle Areni-1",
+          "it": "Grotta Areni-1",
+          "es": "Cueva Areni-1"
+        },
+        {
+          "hy": "3 համտես",
+          "en": "3 cellar tastings",
+          "ru": "3 дегустации",
+          "zh": "三家酒窖品鉴",
+          "fr": "3 dégustations",
+          "de": "3 Kellerproben",
+          "it": "3 degustazioni",
+          "es": "3 catas"
+        },
+        {
+          "hy": "Նորավանք",
+          "en": "Noravank red cliffs",
+          "ru": "Нораванк",
+          "zh": "诺拉旺克红崖",
+          "fr": "Falaises de Noravank",
+          "de": "Rote Felsen von Norawank",
+          "it": "Falesie di Noravank",
+          "es": "Acantilados de Noravank"
+        }
+      ],
+      "gallery": [
+        "/images/wine.jpg"
+      ]
+    },
+    {
+      "id": "vip-week",
+      "slug": "seven-day-concierge",
+      "durationDays": 7,
+      "durationLabel": {
+        "hy": "7 օր VIP",
+        "en": "7 Days VIP",
+        "ru": "7 дней VIP",
+        "zh": "7 天 VIP",
+        "fr": "7 jours VIP",
+        "de": "7 Tage VIP",
+        "it": "7 giorni VIP",
+        "es": "7 días VIP"
+      },
+      "title": {
+        "hy": "Հայաստանի ստորագրային շաբաթ",
+        "en": "The Armenia Signature Week",
+        "ru": "Фирменная неделя Армении",
+        "zh": "亚美尼亚签名周",
+        "fr": "La semaine signature d’Arménie",
+        "de": "Die Signature Week Armeniens",
+        "it": "La settimana signature dell’Armenia",
+        "es": "La semana insignia de Armenia"
+      },
+      "description": {
+        "hy": "Օդանավակայանից օդանավակայան՝ հինգաստղանի հյուրանոցներ, վարորդ և 24/7 կոնսյերժ։",
+        "en": "Airport to airport: five-star stays, private driver, daily itineraries, and a 24/7 concierge on WhatsApp.",
+        "ru": "От аэропорта до аэропорта: пятизвёздочные отели, водитель и консьерж 24/7.",
+        "zh": "从机场到机场：五星住宿、私人司机、每日行程，以及 WhatsApp 全天候礼宾。",
+        "fr": "D’aéroport à aéroport : hôtels cinq étoiles, chauffeur privé et concierge 24 h/24.",
+        "de": "Von Flughafen zu Flughafen: Fünf-Sterne-Hotels, Privatchauffeur und Concierge rund um die Uhr.",
+        "it": "Da aeroporto ad aeroporto: hotel a cinque stelle, autista privato e concierge 24 ore su 24.",
+        "es": "De aeropuerto a aeropuerto: hoteles de cinco estrellas, chófer privado y conserje 24/7."
+      },
+      "image": "/images/hero-4.jpg",
+      "priceUsd": 2890,
+      "rating": 5,
+      "reviews": 86,
+      "type": "vip",
+      "included": [
+        "transport",
+        "lunch",
+        "guide",
+        "hotel",
+        "transfer"
+      ],
+      "highlights": [
+        {
+          "hy": "Հանդիպում EVN-ում",
+          "en": "Meet & greet at EVN",
+          "ru": "Встреча в EVN",
+          "zh": "埃里温机场迎宾",
+          "fr": "Accueil à EVN",
+          "de": "Empfang am EVN",
+          "it": "Accoglienza a EVN",
+          "es": "Recibimiento en EVN"
+        },
+        {
+          "hy": "Բուտիկ 5★",
+          "en": "Boutique 5★ hotels",
+          "ru": "Бутик 5★",
+          "zh": "精品五星酒店",
+          "fr": "Hôtels boutique 5★",
+          "de": "Boutique-Hotels 5★",
+          "it": "Hotel boutique 5★",
+          "es": "Hoteles boutique 5★"
+        },
+        {
+          "hy": "Ամենօրյա տուրեր",
+          "en": "Private daily tours",
+          "ru": "Ежедневные туры",
+          "zh": "每日私人游览",
+          "fr": "Excursions privées quotidiennes",
+          "de": "Tägliche Privattouren",
+          "it": "Tour privati quotidiani",
+          "es": "Tours privados diarios"
+        }
+      ],
+      "gallery": [
+        "/images/hero-4.jpg"
+      ]
+    },
+    {
+      "id": "yerevan-night",
+      "slug": "yerevan-after-dark",
+      "durationDays": 1,
+      "durationLabel": {
+        "hy": "Երեկո",
+        "en": "Evening",
+        "ru": "Вечер",
+        "zh": "傍晚",
+        "fr": "Soirée",
+        "de": "Abend",
+        "it": "Sera",
+        "es": "Noche"
+      },
+      "title": {
+        "hy": "Երևան գիշերով — VIP",
+        "en": "Yerevan After Dark — VIP Night",
+        "ru": "Ереван после заката — VIP",
+        "zh": "夜色埃里温 — VIP 之夜",
+        "fr": "Erevan après la nuit tombée — VIP",
+        "de": "Jerewan nach Einbruch der Dunkelheit — VIP",
+        "it": "Yerevan dopo il tramonto — VIP",
+        "es": "Ereván al anochecer — noche VIP"
+      },
+      "description": {
+        "hy": "Կասկադ ոսկեգույն ժամին, կոնյակի մառան և սեղան տանիքում։",
+        "en": "Cascade at golden hour, a private brandy cellar, and a reserved table at a Republic Square rooftop.",
+        "ru": "Каскад на золотом часе, коньячный погреб и стол на крыше.",
+        "zh": "黄金时刻的卡斯卡德、私人白兰地酒窖，以及共和国广场屋顶预留餐桌。",
+        "fr": "La Cascade à l’heure dorée, cave à cognac privée et table en rooftop.",
+        "de": "Kaskade zur goldenen Stunde, privater Cognac-Keller und Tisch auf dem Dach.",
+        "it": "Cascade all’ora d’oro, cantina di brandy privata e tavolo sul rooftop.",
+        "es": "La Cascada a la hora dorada, bodega privada de brandy y mesa en la azotea."
+      },
+      "image": "/images/city.jpg",
+      "priceUsd": 210,
+      "rating": 4.7,
+      "reviews": 97,
+      "type": "vip",
+      "included": [
+        "transport",
+        "guide"
+      ],
+      "highlights": [
+        {
+          "hy": "Կասկադ և Օպերա",
+          "en": "Cascade & Opera",
+          "ru": "Каскад и Опера",
+          "zh": "卡斯卡德与歌剧院",
+          "fr": "Cascade et Opéra",
+          "de": "Kaskade und Oper",
+          "it": "Cascade e Opera",
+          "es": "Cascada y Ópera"
+        },
+        {
+          "hy": "Արարատ մառան",
+          "en": "Ararat brandy cellar",
+          "ru": "Погреб Арарат",
+          "zh": "阿拉拉特白兰地酒窖",
+          "fr": "Cave de cognac Ararat",
+          "de": "Ararat-Cognackeller",
+          "it": "Cantina di brandy Ararat",
+          "es": "Bodega de brandy Ararat"
+        },
+        {
+          "hy": "Տանիք",
+          "en": "Rooftop reservation",
+          "ru": "Столик на крыше",
+          "zh": "屋顶餐厅预订",
+          "fr": "Réservation en rooftop",
+          "de": "Dachreservierung",
+          "it": "Prenotazione sul rooftop",
+          "es": "Reserva en la azotea"
+        }
+      ],
+      "gallery": [
+        "/images/city.jpg"
+      ]
+    }
+  ],
+  "transfers": [
+    {
+      "id": "mercedes-e",
+      "vehicle": {
+        "hy": "Mercedes E-Class",
+        "en": "Mercedes E-Class",
+        "ru": "Mercedes E-Class",
+        "zh": "奔驰 E 级",
+        "fr": "Mercedes Classe E",
+        "de": "Mercedes E-Klasse",
+        "it": "Mercedes Classe E",
+        "es": "Mercedes Clase E"
+      },
+      "seats": 3,
+      "priceUsd": 85,
+      "features": [
+        {
+          "hy": "Հանդիպում ցուցանակով",
+          "en": "Meet & greet with name sign",
+          "ru": "Встреча с табличкой",
+          "zh": "举名牌迎宾",
+          "fr": "Accueil avec pancarte nominative",
+          "de": "Empfang mit Namensschild",
+          "it": "Accoglienza con cartello nominativo",
+          "es": "Recibimiento con cartel con su nombre"
+        },
+        {
+          "hy": "Ջուր և Wi-Fi",
+          "en": "Bottled water & Wi-Fi",
+          "ru": "Вода и Wi-Fi",
+          "zh": "瓶装水与 Wi-Fi",
+          "fr": "Eau et Wi-Fi",
+          "de": "Wasser und WLAN",
+          "it": "Acqua e Wi-Fi",
+          "es": "Agua y Wi-Fi"
+        },
+        {
+          "hy": "Թռիչքի հետևում",
+          "en": "Flight tracking",
+          "ru": "Отслеживание рейса",
+          "zh": "航班动态跟踪",
+          "fr": "Suivi du vol",
+          "de": "Flugverfolgung",
+          "it": "Monitoraggio del volo",
+          "es": "Seguimiento del vuelo"
+        }
+      ],
+      "image": "",
+      "gallery": []
+    },
+    {
+      "id": "mercedes-v",
+      "vehicle": {
+        "hy": "Mercedes V-Class VIP",
+        "en": "Mercedes V-Class VIP",
+        "ru": "Mercedes V-Class VIP",
+        "zh": "奔驰 V 级 VIP",
+        "fr": "Mercedes Classe V VIP",
+        "de": "Mercedes V-Klasse VIP",
+        "it": "Mercedes Classe V VIP",
+        "es": "Mercedes Clase V VIP"
+      },
+      "seats": 6,
+      "priceUsd": 140,
+      "features": [
+        {
+          "hy": "Կապիտանական նստատեղեր",
+          "en": "Captain chairs, privacy glass",
+          "ru": "Кресла капитана",
+          "zh": "机长座椅与隐私玻璃",
+          "fr": "Sièges captain et vitres privatives",
+          "de": "Kapitänssessel, Privacy-Glas",
+          "it": "Sedili captain e vetri privacy",
+          "es": "Asientos capitán y cristales de privacidad"
+        },
+        {
+          "hy": "Մանկական նստատեղ",
+          "en": "Child seats on request",
+          "ru": "Детские кресла",
+          "zh": "可应要求提供儿童座椅",
+          "fr": "Sièges enfants sur demande",
+          "de": "Kindersitze auf Wunsch",
+          "it": "Seggiolini su richiesta",
+          "es": "Sillas infantiles bajo petición"
+        },
+        {
+          "hy": "Ուղեբեռի օգնություն",
+          "en": "Luggage assistance",
+          "ru": "Помощь с багажом",
+          "zh": "行李协助",
+          "fr": "Aide aux bagages",
+          "de": "Hilfe beim Gepäck",
+          "it": "Assistenza bagagli",
+          "es": "Ayuda con el equipaje"
+        }
+      ],
+      "image": "",
+      "gallery": []
+    },
+    {
+      "id": "sprinter",
+      "vehicle": {
+        "hy": "Luxury Sprinter (խումբ)",
+        "en": "Luxury Sprinter (Group)",
+        "ru": "Luxury Sprinter (группа)",
+        "zh": "豪华 Sprinter（团体）",
+        "fr": "Sprinter de luxe (groupe)",
+        "de": "Luxury Sprinter (Gruppe)",
+        "it": "Sprinter di lusso (gruppo)",
+        "es": "Sprinter de lujo (grupo)"
+      },
+      "seats": 12,
+      "priceUsd": 210,
+      "features": [
+        {
+          "hy": "Օդանավակայանից ցանկացած հյուրանոց",
+          "en": "Airport to any hotel in Yerevan",
+          "ru": "Из аэропорта в любой отель",
+          "zh": "机场至埃里温任意酒店",
+          "fr": "De l’aéroport à tout hôtel d’Erevan",
+          "de": "Vom Flughafen in jedes Hotel in Jerewan",
+          "it": "Dall’aeroporto a qualsiasi hotel di Yerevan",
+          "es": "Del aeropuerto a cualquier hotel de Ereván"
+        },
+        {
+          "hy": "Անգլերեն / ռուսերեն",
+          "en": "English / Russian speaking driver",
+          "ru": "Водитель EN / RU",
+          "zh": "英语或俄语司机",
+          "fr": "Chauffeur anglophone ou russophone",
+          "de": "Fahrer mit Englisch oder Russisch",
+          "it": "Autista di lingua inglese o russa",
+          "es": "Conductor que habla inglés o ruso"
+        },
+        {
+          "hy": "24/7 դիսպետչեր",
+          "en": "24/7 dispatch",
+          "ru": "Диспетчер 24/7",
+          "zh": "全天候调度",
+          "fr": "Régulation 24 h/24",
+          "de": "Disposition rund um die Uhr",
+          "it": "Centralino 24 ore su 24",
+          "es": "Despacho 24/7"
+        }
+      ],
+      "image": "",
+      "gallery": []
+    }
+  ],
+  "hotels": [
+    {
+      "id": "alexander",
+      "images": [
+        "/images/hotel-1.jpg"
+      ],
+      "name": {
+        "hy": "The Alexander, a Luxury Collection",
+        "en": "The Alexander, a Luxury Collection",
+        "ru": "The Alexander, a Luxury Collection",
+        "zh": "The Alexander, a Luxury Collection",
+        "fr": "The Alexander, a Luxury Collection",
+        "de": "The Alexander, a Luxury Collection",
+        "it": "The Alexander, a Luxury Collection",
+        "es": "The Alexander, a Luxury Collection"
+      },
+      "place": {
+        "hy": "Երևան · Հանրապետության հրապարակ",
+        "en": "Yerevan · Republic Square",
+        "ru": "Ереван · Площадь Республики",
+        "zh": "埃里温 · 共和国广场",
+        "fr": "Erevan · Place de la République",
+        "de": "Jerewan · Platz der Republik",
+        "it": "Yerevan · Piazza della Repubblica",
+        "es": "Ereván · Plaza de la República"
+      },
+      "note": {
+        "hy": "Հինգաստղանի դրոշակակիր՝ Օպերայի կողքին։",
+        "en": "Flagship five-star, walking distance to the Opera.",
+        "ru": "Флагманская пятёрка в шаге от Оперы.",
+        "zh": "旗舰五星，步行即到歌剧院。",
+        "fr": "Cinq étoiles phare, à deux pas de l’Opéra.",
+        "de": "Flaggschiff mit fünf Sternen, zu Fuß zur Oper.",
+        "it": "Cinque stelle di punta, a pochi passi dall’Opera.",
+        "es": "Cinco estrellas insignia, a un paso de la Ópera."
+      },
+      "priceUsd": 520
+    },
+    {
+      "id": "grand-hotel",
+      "images": [
+        "/images/hotel-2.jpg"
+      ],
+      "name": {
+        "hy": "Grand Hotel Yerevan",
+        "en": "Grand Hotel Yerevan",
+        "ru": "Grand Hotel Yerevan",
+        "zh": "Grand Hotel Yerevan",
+        "fr": "Grand Hotel Yerevan",
+        "de": "Grand Hotel Yerevan",
+        "it": "Grand Hotel Yerevan",
+        "es": "Grand Hotel Yerevan"
+      },
+      "place": {
+        "hy": "Երևան · Աբովյան փողոց",
+        "en": "Yerevan · Abovyan Street",
+        "ru": "Ереван · улица Абовяна",
+        "zh": "埃里温 · 阿博维扬街",
+        "fr": "Erevan · rue Abovyan",
+        "de": "Jerewan · Abowjan-Straße",
+        "it": "Yerevan · via Abovyan",
+        "es": "Ereván · calle Abovyan"
+      },
+      "note": {
+        "hy": "Արվեստով լի բուտիկ հյուրանոց՝ տանիքի լողավազանով։",
+        "en": "Art-filled boutique grande dame with a rooftop pool.",
+        "ru": "Бутик с искусством и бассейном на крыше.",
+        "zh": "充满艺术的精品酒店，带屋顶泳池。",
+        "fr": "Boutique chargée d’art, avec piscine sur le toit.",
+        "de": "Kunstvolle Boutique mit Dachpool.",
+        "it": "Boutique d’arte con piscina sul tetto.",
+        "es": "Boutique con arte y piscina en la azotea."
+      },
+      "priceUsd": 290
+    },
+    {
+      "id": "tufenkian",
+      "images": [
+        "/images/hotel-3.jpg"
+      ],
+      "name": {
+        "hy": "Tufenkian Old Dilijan",
+        "en": "Tufenkian Old Dilijan",
+        "ru": "Tufenkian Old Dilijan",
+        "zh": "Tufenkian Old Dilijan",
+        "fr": "Tufenkian Old Dilijan",
+        "de": "Tufenkian Old Dilijan",
+        "it": "Tufenkian Old Dilijan",
+        "es": "Tufenkian Old Dilijan"
+      },
+      "place": {
+        "hy": "Դիլիջանի ազգային պարկ",
+        "en": "Dilijan National Park",
+        "ru": "Дилижанский нацпарк",
+        "zh": "迪利然国家公园",
+        "fr": "Parc national de Dilijan",
+        "de": "Nationalpark Dilidschan",
+        "it": "Parco nazionale di Dilijan",
+        "es": "Parque nacional de Diliján"
+      },
+      "note": {
+        "hy": "Ժառանգական սենյակներ անտառային քաղաքում։",
+        "en": "Heritage rooms in the forested spa town.",
+        "ru": "Исторические номера в лесном курорте.",
+        "zh": "森林温泉小镇中的历史客房。",
+        "fr": "Chambres patrimoniales dans la ville thermale forestière.",
+        "de": "Historische Zimmer in der bewaldeten Kurstadt.",
+        "it": "Camere storiche nella città termale tra i boschi.",
+        "es": "Habitaciones históricas en el balneario entre bosques."
+      },
+      "priceUsd": 240
+    }
+  ],
+  "heroSlides": [
+    {
+      "image": "/images/hero-1.jpg",
+      "caption": {
+        "hy": "Լեռնաշխարհը լուսաբացին",
+        "en": "Highlands at first light",
+        "ru": "Нагорье на рассвете",
+        "zh": "晨光中的高地",
+        "fr": "Hauts plateaux au premier jour",
+        "de": "Hochland im ersten Licht",
+        "it": "Altipiani alla prima luce",
+        "es": "Tierras altas al amanecer"
+      }
+    },
+    {
+      "image": "/images/hero-2.jpg",
+      "caption": {
+        "hy": "Ժայռային վանքեր",
+        "en": "Cliffside monasteries",
+        "ru": "Монастыри на скалах",
+        "zh": "崖壁上的修道院",
+        "fr": "Monastères à flanc de falaise",
+        "de": "Klöster an der Felswand",
+        "it": "Monasteri sulla rupe",
+        "es": "Monasterios en el acantilado"
+      }
+    },
+    {
+      "image": "/images/hero-3.jpg",
+      "caption": {
+        "hy": "Սևանա լիճ",
+        "en": "Lake Sevan at altitude",
+        "ru": "Озеро Севан",
+        "zh": "高海拔的塞凡湖",
+        "fr": "Le lac Sevan en altitude",
+        "de": "Der Sewansee in der Höhe",
+        "it": "Il lago Sevan in quota",
+        "es": "El lago Sevan en altura"
+      }
+    },
+    {
+      "image": "/images/hero-4.jpg",
+      "caption": {
+        "hy": "Երևանի գիշերներ",
+        "en": "Five-star Yerevan nights",
+        "ru": "Ночи Еревана",
+        "zh": "埃里温的五星夜晚",
+        "fr": "Nuits cinq étoiles à Erevan",
+        "de": "Fünf-Sterne-Nächte in Jerewan",
+        "it": "Notti a cinque stelle a Yerevan",
+        "es": "Noches de cinco estrellas en Ereván"
+      }
+    }
+  ],
+  "seo": {
+    "title": {
+      "hy": "Armenia Elite Tours & Concierge | VIP",
+      "en": "Armenia Elite Tours & Concierge | VIP",
+      "ru": "Armenia Elite Tours & Concierge | VIP",
+      "zh": "Armenia Elite Tours & Concierge | VIP",
+      "fr": "Armenia Elite Tours & Concierge | VIP",
+      "de": "Armenia Elite Tours & Concierge | VIP",
+      "it": "Armenia Elite Tours & Concierge | VIP",
+      "es": "Armenia Elite Tours & Concierge | VIP"
+    },
+    "description": {
+      "hy": "Դիմավորում ենք դարպասի մոտ, տեղափոխում շքեղությամբ և կազմում ամեն ժամը. դուք գնում եք միայն ավիատոմսը։",
+      "en": "We meet you at the gate, move you in luxury, and curate every hour — you only buy the plane ticket.",
+      "ru": "Встречаем у трапа, везём в люксе и собираем каждый час — вы покупаете только авиабилет.",
+      "zh": "我们在登机口迎接您，以豪华方式接送，并安排每一小时——您只需购买机票。",
+      "fr": "Nous vous accueillons à la porte, vous conduisons dans le luxe et organisons chaque heure — vous n’achetez que le billet d’avion.",
+      "de": "Wir empfangen Sie am Gate, fahren Sie im Luxus und gestalten jede Stunde — Sie kaufen nur das Flugticket.",
+      "it": "Vi accogliamo al gate, vi spostiamo nel lusso e curiamo ogni ora — voi comprate solo il biglietto aereo.",
+      "es": "Le recibimos en la puerta, le movemos con lujo y cuidamos cada hora — usted solo compra el billete de avión."
+    },
+    "ogImage": "/images/hero-1.jpg",
+    "siteUrl": "",
+    "gaId": "",
+    "gtmId": ""
+  }
+}
